@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Pasted image 20260512072125.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Realms/Shadowfell.md","permalink":"/world/realms/shadowfell/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Pasted image 20260512072125.png"}}
+{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Pasted image 20260512072125.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Realms/Shadowfell.md","permalink":"/world/realms/shadowfell/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"z_Assets/Pasted image 20260512072125.png"}}
 ---
 
 > [!infobox|left]+

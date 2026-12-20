@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"[Faerûn]]","image":"Sword Coast.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Regions/Sword Coast.md","permalink":"/world/regions/sword-coast/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Continents/Faerûn.md|Faerûn](/img/user/2-World/Continents/Faer%C3%BBn.md)","image":"Sword Coast.png"}}
+{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Continents/Faerûn.md|Faerûn]]","image":"Sword Coast.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Regions/Sword Coast.md","permalink":"/world/regions/sword-coast/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Continents/Faerûn|Faerûn]]","image":"z_Assets/website/Sword Coast.png"}}
 ---
 
 
@@ -93,8 +93,8 @@ Today, in the early **1500s DR**, the Sword Coast stands as a beacon of commerce
 # Hubs
 | File                                               | Category   |
 | -------------------------------------------------- | ---------- |
-| [[2-World/Hubs/Daggerford\|Daggerford]]         | Town +200  |
 | [[2-World/Hubs/Baldur’s Gate\|Baldur’s Gate]]   | City +1500 |
+| [[2-World/Hubs/Daggerford\|Daggerford]]         | Town +200  |
 | [[2-World/Hubs/Gillian’s Hill\|Gillian’s Hill]] | Hamlet <80 |
 | [[2-World/Hubs/Waterdeep\|Waterdeep]]           | City +1500 |
 

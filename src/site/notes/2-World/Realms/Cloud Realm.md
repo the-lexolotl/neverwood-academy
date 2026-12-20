@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Template_Galaxy_Placeholder.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Realms/Cloud Realm.md","permalink":"/world/realms/cloud-realm/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Template_Galaxy_Placeholder.png"}}
+{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Template_Galaxy_Placeholder.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Realms/Cloud Realm.md","permalink":"/world/realms/cloud-realm/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"z_Assets/Placeholder Images/Template_Galaxy_Placeholder.png"}}
 ---
 
 > [!infobox|left]+
@@ -15,7 +15,7 @@
 
 # Description
 ### Overview
-This vast cloudbound demiplane is home to the Storm King **[[2-World/People/Other/Aurum Aethelos\|Aurum Aethelos]]** and his giant kin. Unlike constructed demiplanes, it is a naturally occurring pocket of reality shaped by elemental air and ancient giant magic.
+This vast cloudbound demiplane is home to the Storm King **[[2-World/People/Other/Up the Beanstalk/Aurum Aethelos\|Aurum Aethelos]]** and his giant kin. Unlike constructed demiplanes, it is a naturally occurring pocket of reality shaped by elemental air and ancient giant magic.
 
 ## Physical Properties
 The realm consists of:
@@ -35,7 +35,7 @@ Air and storm magic are greatly enhanced. Lightning, wind, and weather-based spe
 
 ## Inhabitants
 * **Cloud Giants** – artisans, nobles, and scholars
-* **Storm Giants** – including [[2-World/People/Other/Aurum Aethelos\|Aurum Aethelos]] himself
+* **Storm Giants** – including [[2-World/People/Other/Up the Beanstalk/Aurum Aethelos\|Aurum Aethelos]] himself
 * Lesser servants, creatures of air, and possibly bound elementals
 
 ## Cosmological Role

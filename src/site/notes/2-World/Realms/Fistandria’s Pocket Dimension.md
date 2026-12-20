@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Template_Galaxy_Placeholder.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Realms/Fistandria’s Pocket Dimension.md","permalink":"/world/realms/fistandria-s-pocket-dimension/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Template_Galaxy_Placeholder.png"}}
+{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Template_Galaxy_Placeholder.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Realms/Fistandria’s Pocket Dimension.md","permalink":"/world/realms/fistandria-s-pocket-dimension/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"z_Assets/Placeholder Images/Template_Galaxy_Placeholder.png"}}
 ---
 
 > [!infobox|left]+

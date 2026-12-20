@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/PointofInterest"],"MyContainer":["[Central Campus]]","[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy]]"],"MyCategory":"Library","obsidianUIMode":"preview","image":"Biblioplex.webp","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Points of Interest/Neverwood Academy/Biblioplex.md","permalink":"/world/points-of-interest/neverwood-academy/biblioplex/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Central Campus.md|Central Campus](/img/user/2-World/Places/Central%20Campus.md)","[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy]]"],"MyCategory":"Library","obsidianUIMode":"preview","image":"Biblioplex.webp"}}
+{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Central Campus.md|Central Campus]]","[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy]]"],"MyCategory":"Library","obsidianUIMode":"preview","image":"Biblioplex.webp","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Points of Interest/Neverwood Academy/Biblioplex.md","permalink":"/world/points-of-interest/neverwood-academy/biblioplex/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Central Campus|Central Campus]]","[[2-World/Hubs/Neverwood Academy|Neverwood Academy]]"],"MyCategory":"Library","obsidianUIMode":"preview","image":"z_Assets/Maps/Biblioplex.webp"}}
 ---
 
 
@@ -34,8 +34,8 @@ Radiating outward from the Biblioplex are the Torches of Enlightenment, five vas
 # People
 | File                                                                                                    | Race      | Gender | Role           |
 | ------------------------------------------------------------------------------------------------------- | --------- | ------ | -------------- |
-| [[2-World/People/Neverwood Academy/Staff/General/Isabrough\|Isabrough]]                              | Treant    | Female | Head Librarian |
 | [[2-World/People/Neverwood Academy/Staff/Automatons/Construct V339\|Construct V339]]                 | Automaton | Other  | Automaton      |
+| [[2-World/People/Neverwood Academy/Staff/General/Isabrough\|Isabrough]]                              | Treant    | Female | Head Librarian |
 | [[2-World/People/Neverwood Academy/Staff/Hospitality and Retail/Aisla Fitzbottom\|Aisla Fitzbottom]] | Gnome     | Female | Cafe Manager   |
 | [[2-World/People/Neverwood Academy/Staff/Hospitality and Retail/Groff Lundquist\|Groff Lundquist]]   | Human     | Male   | Shop Manager   |
 

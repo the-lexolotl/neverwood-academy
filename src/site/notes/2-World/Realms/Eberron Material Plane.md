@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Pasted image 20260511224636.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"aliases":["Material Plane"],"dg-path":"World/Realms/Eberron Material Plane.md","permalink":"/world/realms/eberron-material-plane/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Pasted image 20260511224636.png","aliases":["Material Plane"]}}
+{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"Pasted image 20260511224636.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"aliases":["Material Plane"],"dg-path":"World/Realms/Eberron Material Plane.md","permalink":"/world/realms/eberron-material-plane/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Realm"],"obsidianUIMode":"preview","MyContainer":null,"image":"z_Assets/Pasted image 20260511224636.png","aliases":["Material Plane"]}}
 ---
 
 > [!infobox|left]+

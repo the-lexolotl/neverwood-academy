@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/StarSystem"],"obsidianUIMode":"preview","MyContainer":"[Prime Material Plane]]","image":"Pasted image 20260505131628.png","dg-publish":true,"dg-show-backlinks":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-path":"World/Star Systems/Greyspace.md","permalink":"/world/star-systems/greyspace/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/StarSystem"],"obsidianUIMode":"preview","MyContainer":"[[Prime Material Plane|Prime Material Plane](/img/user/2-World/Realms/Prime%20Material%20plane.md)","image":"Pasted image 20260505131628.png"}}
+{"tags":["Category/StarSystem"],"obsidianUIMode":"preview","MyContainer":"[[Prime Material Plane|Prime Material Plane]]","image":"Pasted image 20260505131628.png","dg-publish":true,"dg-show-backlinks":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-path":"World/Star Systems/Greyspace.md","permalink":"/world/star-systems/greyspace/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/StarSystem"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Realms/Prime Material plane|Prime Material Plane]]","image":"z_Assets/Pasted image 20260505131628.png"}}
 ---
 
 

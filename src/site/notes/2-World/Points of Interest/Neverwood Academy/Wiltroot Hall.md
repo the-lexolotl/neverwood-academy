@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/PointofInterest"],"MyContainer":["[Witherbloom Campus]]","[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy]]"],"MyCategory":"Academy Building","obsidianUIMode":"preview","image":"Tier 1 - Wiltroot Hall - Day - 3150x4200 -  45x60 - 70px - grid.webp","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Points of Interest/Neverwood Academy/Wiltroot Hall.md","permalink":"/world/points-of-interest/neverwood-academy/wiltroot-hall/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Witherbloom Campus.md|Witherbloom Campus](/img/user/2-World/Places/Witherbloom%20Campus.md)","[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy]]"],"MyCategory":"Academy Building","obsidianUIMode":"preview","image":"Tier 1 - Wiltroot Hall - Day - 3150x4200 -  45x60 - 70px - grid.webp"}}
+{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Witherbloom Campus.md|Witherbloom Campus]]","[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy]]"],"MyCategory":"Academy Building","obsidianUIMode":"preview","image":"Tier 1 - Wiltroot Hall - Day - 3150x4200 -  45x60 - 70px - grid.webp","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Points of Interest/Neverwood Academy/Wiltroot Hall.md","permalink":"/world/points-of-interest/neverwood-academy/wiltroot-hall/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Witherbloom Campus|Witherbloom Campus]]","[[2-World/Hubs/Neverwood Academy|Neverwood Academy]]"],"MyCategory":"Academy Building","obsidianUIMode":"preview","image":"z_Assets/Maps/Tier 1 - Wiltroot Hall - Day - 3150x4200 -  45x60 - 70px - grid.webp"}}
 ---
 
 
@@ -26,8 +26,9 @@ Despite its isolated reputation, Wiltroot Hall is considered safe and stable und
 |             | 🕓:         |
 
 # Quests
-| File |
-| ---- |
+| File                                                     |
+| -------------------------------------------------------- |
+| [[2-Quests/Mascots Everywhere!\|Mascots Everywhere!]] |
 
 { .block-language-dataview}
 

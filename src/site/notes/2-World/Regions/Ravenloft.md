@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"None","image":"Pasted image 20260512072515.png","dg-publish":true,"dg-show-backlinks":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-path":"World/Regions/Ravenloft.md","permalink":"/world/regions/ravenloft/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"None","image":"Pasted image 20260512072515.png"}}
+{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"None","image":"Pasted image 20260512072515.png","dg-publish":true,"dg-show-backlinks":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-path":"World/Regions/Ravenloft.md","permalink":"/world/regions/ravenloft/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Region"],"obsidianUIMode":"preview","MyContainer":"None","image":"z_Assets/Pasted image 20260512072515.png"}}
 ---
 
 

@@ -41,7 +41,7 @@ Your work ethic is recognised and rewarded.
 
 ### Popularity
 Your social presence shapes how others treat you.
-* [[3-Homebrew Mechanics/Academics/Relationships System\|Friendship thresholds]] are **lowered by 2 per point above 2**
-* [[3-Homebrew Mechanics/Academics/Relationships System\|Rival thresholds]] are **increased by 2 per point above 2**
+* [[3-Homebrew Mechanics/Academics/Relationships System\|Friendship thresholds]] are **lowered by 1 per point above 2**
+* [[3-Homebrew Mechanics/Academics/Relationships System\|Rival thresholds]] are **increased by 1 per point above 2**
 
-> Example: Popularity 4 shifts thresholds to **6 (friendship)** and **-14 (rivalry)**
+> Example: Popularity 4 shifts thresholds to **3 (friendship)** and **-7 (rivalry)**

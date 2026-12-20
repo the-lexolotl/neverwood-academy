@@ -1,5 +1,5 @@
 ---
-{"dg-home":true,"dg-publish":true,"dg-show-local-graph":false,"dg-show-inline-title":false,"dg-show-backlinks":false,"dg-show-toc":false,"cssclasses":"homepage","dg-hide":false,"banner":"![z_Assets/website/Banner.png](/img/user/z_Assets/website/Banner.png)","content-start":11,"banner-height":540,"banner-fade":-35,"dg-path":"Home Page.md","permalink":"/home-page/","contentClasses":"homepage","tags":["gardenEntry"],"dgPassFrontmatter":true,"dg-note-properties":{"cssclasses":"homepage","banner":"![z_Assets/website/Banner.png](/img/user/z_Assets/website/Banner.png)","content-start":11,"banner-height":540,"banner-fade":-35}}
+{"dg-home":true,"dg-publish":true,"dg-show-local-graph":false,"dg-show-inline-title":false,"dg-show-backlinks":false,"dg-show-toc":false,"cssclasses":"homepage","dg-hide":false,"banner":"![[z_Assets/website/Banner.png]]","content-start":11,"banner-height":540,"banner-fade":-35,"dg-path":"Home Page.md","permalink":"/home-page/","contentClasses":"homepage","tags":["gardenEntry"],"dgPassFrontmatter":true,"dg-note-properties":{"cssclasses":"homepage","banner":"![[z_Assets/website/Banner.png]]","content-start":11,"banner-height":540,"banner-fade":-35}}
 ---
 
 # Neverwood Academy: *The Ruined Syllabus*
@@ -54,11 +54,11 @@ Welcome to the authorised archive of **Neverwood Academy**, a centre of magical 
 ## 🏛️ World Lore
 
 <div class="img-grid cols-5">
-  <a href="/neverwood-academy/" class="img-btn"><img src="/img/Homepage%20Buttons/Neverwood%20sq.png" alt="Neverwood Academy"></a>
-  <a href="/neverwood-staff/" class="img-btn"><img src="/img/Homepage%20Buttons/Staff.png" alt="Neverwood Staff"></a>
-  <a href="/neverwinter/" class="img-btn"><img src="/img/Homepage%20Buttons/Neverwinter%20square.png" alt="Neverwinter"></a>
-  <a href="/the-north/" class="img-btn"><img src="/img/Homepage%20Buttons/The%20North.png" alt="The North"></a>
-  <a href="/faerun/" class="img-btn"><img src="/img/Homepage%20Buttons/Faer%C3%BBn.png" alt="Faerûn"></a>
+  <a href="https://www.neverwood.co.uk/world/hubs/neverwood-academy/" class="img-btn"><img src="/img/Homepage%20Buttons/Neverwood%20sq.png" alt="Neverwood Academy"></a>
+  <a href="https://www.neverwood.co.uk/neverwood-staff/" class="img-btn"><img src="/img/Homepage%20Buttons/Staff.png" alt="Neverwood Staff"></a>
+  <a href="https://www.neverwood.co.uk/world/hubs/neverwinter/" class="img-btn"><img src="/img/Homepage%20Buttons/Neverwinter%20square.png" alt="Neverwinter"></a>
+  <a href="https://www.neverwood.co.uk/world/regions/the-north/" class="img-btn"><img src="/img/Homepage%20Buttons/The%20North.png" alt="The North"></a>
+  <a href="https://www.neverwood.co.uk/world/continents/faerun/" class="img-btn"><img src="/img/Homepage%20Buttons/Faer%C3%BBn.png" alt="Faerûn"></a>
 </div>
 
 #### **[[z_Website/World\|Explore the rest of the Multiverse]]**

@@ -47,12 +47,12 @@ Your [[3-Homebrew Mechanics/Academics/Student Skills System\|Student Skill Point
 **Rival:** -5 RP
 ### Popularity Adjustments
 For every point of Popularity above 2:
-- Friendship threshold lowers by 2 RP
-- Rivalry threshold becomes more extreme by +2 RP
+- Friendship threshold lowers by 1 RP
+- Rivalry threshold becomes more extreme by +1 RP
 #### Example
 If your Popularity is 4:
-- Friendship threshold becomes +1 RP
-- Rivalry threshold becomes -9 RP
+- Friendship threshold becomes +3 RP
+- Rivalry threshold becomes -7 RP
 This means:
 - You become Friends more easily
 - You become Rivals less easily
