@@ -1,5 +1,5 @@
 ---
-{"aliases":["Eremis","Catarina"],"tags":["Category/Player"],"Player":"Catarina","Role":"Player","level":4,"max_hp":23,"ac":17,"modifier":2,"pasperc":14,"Status":"Active","PlayerKnownLanguages":["Common","Draconic","Primordial","Sylvan"],"char_role":"Player","char_college":"Silverquill","char_race":"Kobold","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[Nest of the Eldritch Eye]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College\|Silverquill College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild\|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"image":"Eremis Varr.png","dg-publish":true,"dg-pinned":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"subclass":["Peace Domain"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"6.5 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":16,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":2,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":0,"coin_gp":185,"coin_ep":0,"coin_sp":3,"coin_cp":33,"groupCup":"[[Group Cup Challenge|Group 1](/img/user/2-Quests/Nest%20of%20the%20Eldritch%20Eye.md)","studiedLearning":3,"appliedLearning":2,"extracurricular":0,"jobs":0,"popularity":0,"dg-path":"Party/Eremis Varr/Eremis Varr.md","permalink":"/party/eremis-varr/eremis-varr/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Eremis","Catarina"],"tags":["Category/Player"],"Player":"Catarina","Role":"Player","level":4,"max_hp":23,"ac":17,"modifier":2,"pasperc":14,"Status":"Active","PlayerKnownLanguages":["Common","Draconic","Primordial","Sylvan"],"char_role":"Player","char_college":"Silverquill","char_race":"Kobold","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[Nest of the Eldritch Eye]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College\|Silverquill College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild\|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"image":"Eremis Varr.png","subclass":["Peace Domain"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"6.5 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":16,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":2,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":0,"coin_gp":185,"coin_ep":0,"coin_sp":3,"coin_cp":33,"groupCup":"[[Group Cup Challenge|Group 1](/img/user/2-Quests/Nest%20of%20the%20Eldritch%20Eye.md)","studiedLearning":3,"appliedLearning":2,"extracurricular":0,"jobs":0,"popularity":0}}
+{"aliases":["Eremis","Catarina"],"tags":["Category/Player"],"Player":"Catarina","Role":"Player","level":5,"max_hp":28,"ac":17,"modifier":2,"pasperc":14,"Status":"Active","PlayerKnownLanguages":["Common","Draconic","Primordial","Sylvan"],"char_role":"Player","char_college":"Silverquill","char_race":"Kobold","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[2-Quests/Nest of the Eldritch Eye.md|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller.md|Manthrak’s Malicious Steamroller]]","[[Mascots Everywhere!]]","[[In Search of the Forest Spirit]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508.md|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College.md|Silverquill College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild.md|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"image":"Eremis Varr.png","dg-publish":true,"dg-pinned":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"subclass":["Peace Domain"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"6.5 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":17,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":3,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":0,"coin_gp":204,"coin_ep":0,"coin_sp":1,"coin_cp":33,"groupCup":"[[Group Cup Challenge|Group 1]]","studiedLearning":3,"appliedLearning":2,"extracurricular":0,"jobs":0,"popularity":0,"dg-path":"Party/Eremis Varr/Eremis Varr.md","permalink":"/party/eremis-varr/eremis-varr/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Eremis","Catarina"],"tags":["Category/Player"],"Player":"Catarina","Role":"Player","level":5,"max_hp":28,"ac":17,"modifier":2,"pasperc":14,"Status":"Active","PlayerKnownLanguages":["Common","Draconic","Primordial","Sylvan"],"char_role":"Player","char_college":"Silverquill","char_race":"Kobold","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[2-Quests/Nest of the Eldritch Eye|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller|Manthrak’s Malicious Steamroller]]","[[2-Quests/Mascots Everywhere!]]","[[2-Quests/In Search of the Forest Spirit]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College|Silverquill College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"image":"z_Assets/character_art/Players/Eremis Varr.png","subclass":["Peace Domain"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"6.5 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":17,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":3,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":0,"coin_gp":204,"coin_ep":0,"coin_sp":1,"coin_cp":33,"groupCup":"[[z_Website/Group Cup Challenge|Group 1]]","studiedLearning":3,"appliedLearning":2,"extracurricular":0,"jobs":0,"popularity":0}}
 ---
 
 > [!infobox|left]+ Profile
@@ -10,7 +10,7 @@
 > ---|---|---|---|
 > **Race** | Kobold | **Gender** | Female |
 > **Class** | Cleric | **Subclass** | Peace Domain | 
-> **Level** | 4 | **Status** | Alive |
+> **Level** | 5 | **Status** | Alive |
 > 
 > **Languages:** Common,Draconic,Primordial,Sylvan 
 >  ###### Academic Information
@@ -24,10 +24,10 @@
 > ###### Stats & Senses
 > Stat  |  Value | Sense | Value |
 > ---|---|---|---|
-> **Max HP** | 23 | **Passive Perception** | 14 |
-> **AC** | 17 | **Passive Insight** | 16 |
+> **Max HP** | 28 | **Passive Perception** | 14 |
+> **AC** | 17 | **Passive Insight** | 17 |
 > **Initiative** | 2 | **Passive Investigation** | 9 |
-> **Proficiency** | 2 | **Darkvision** | 60 ft |
+> **Proficiency** | 3 | **Darkvision** | 60 ft |
 > ###### Movement
 > Travel Type | Distance | Jump Type | Distance |
 > ---|---|---|---|
@@ -73,18 +73,18 @@ To those who meet her, Eremis Varr is a contradiction: a creature born of a viol
 | :----------: | :------: | :-------: | :----------: | :----------: | :----: | :------: |
 |    Score     |    13    |    14     |      10      |      8       |   18   |    13    |
 | Ability Mod  |    +1    |    +2     |      +0      |      -1      |   +4   |    +1    |
-| Saving Throw |    +1    |    +2     |      +0      |      -1      |  ● +6  |   ● +3   |
+| Saving Throw |    +1    |    +2     |      +0      |      -1      |  ● +7  |   ● +4   |
 
 |     | Mod | Skill           | Bonus |     |     | Mod | Skill          | Bonus |
 | --- | --- | --------------- | ----- | --- | --- | --- | -------------- | ----- |
-| ○   | Dex | Acrobatics      | +2    |     | ●   | Wis | Medicine       | +6    |
+| ○   | Dex | Acrobatics      | +2    |     | ●   | Wis | Medicine       | +7    |
 | ○   | Wis | Animal Handling | +4    |     | ○   | Int | Nature         | -1    |
 | ○   | Int | Arcana          | +3    |     | ○   | Wis | Perception     | +4    |
 | ○   | Str | Athletics       | +1    |     | ○   | Cha | Performance    | +1    |
-| ○   | Cha | Deception       | +1    |     | ●   | Cha | Persuasion     | +3    |
-| ○   | Int | History         | -1    |     | ●   | Int | Religion       | +5    |
-| ●   | Wis | Insight         | +6    |     | ○   | Dex | Slight of Hand | +2    |
-| ●   | Cha | Intimidation    | +3    |     | ○   | Dex | Stealth        | +2    |
+| ○   | Cha | Deception       | +1    |     | ●   | Cha | Persuasion     | +4    |
+| ○   | Int | History         | -1    |     | ●   | Int | Religion       | +6    |
+| ●   | Wis | Insight         | +7    |     | ○   | Dex | Slight of Hand | +2    |
+| ●   | Cha | Intimidation    | +4    |     | ○   | Dex | Stealth        | +2    |
 | ○   | Int | Investigation   | -1    |     | ○   | Wis | Survival       | +4    |
 ## Student Skill Points 
 
@@ -96,8 +96,9 @@ To those who meet her, Eremis Varr is a contradiction: a creature born of a viol
 **Studied Learning:** You are devoted to studying and doing homework assignments. You may opt to work on one homework assignment between classes.
 
 ## Other Skills/Proficiencies 
-- Advantage to avoid or end the frightened condition
-- Light Armour 
+- Advantage on saving throws to avoid or end the frightened condition
+- Resistance to damage from ranged attacks (Shield of Missile Attraction)
+- Light Armour
 - Medium Armour
 - Shields
 - Simple Weapons
@@ -115,25 +116,41 @@ To those who meet her, Eremis Varr is a contradiction: a creature born of a viol
 
 | Platinum (pp)    | Gold (gp)        | Electrum (ep)    | Silver (sp)      | Copper (cp)      |
 | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
-| `= this.coin_pp` | 185 | `= this.coin_ep` | 3 | 33 |
+| `= this.coin_pp` | 204 | `= this.coin_ep` | 1 | 33 |
 ### Items
-> [!example]- Equipment (5)
+> [!example]- Equipment (13)
 > Chain Shirt
-Ink (1 ounce bottle)
-Ink Pen
-Shield
-Silvered Sickle
+> Charm of the Eldritch Eye
+> Eremis's Dorm Room Key
+> "Forest Spirit" x 4
+> Gatank Leg
+> Gold Locket
+> Mace
+> Neverwood - Silverquill Uniform
+> Rations x 9
+> Ring of Free Action
+> Shield of Missile Attraction
+> Tent
+> Waterskin x 2
 
-> [!example]- Backpack (6)
+> [!example]- Backpack (7)
+> Bedroll
 > Blanket
-Holy Water
-Lamp
-Rations
-Robe
-Tinderbox
+> Holy Water
+> Lamp
+> Rations x 10
+> Robe
+> Tinderbox
 
-> [!example]- Pouch (0)
-> This is my text 
+> [!example]- Pouch (5)
+> Elemental Gem (Emerald)
+> Ink (1 ounce bottle)
+> Ink Pen
+> Oil x 2
+> Silvered Sickle
+
+> [!example]- Not on D&D Beyond (1)
+> Shield
 
 ## Vault 
 ### Coin
@@ -149,7 +166,7 @@ Tinderbox
 
 **Groups:** [[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]],[[2-World/Groups/Colleges/Silverquill College\|Silverquill College]],[[2-World/Groups/Neverwood Guilds/Adventuring Guild\|Adventuring Guild]]
 
-**Quests:** [[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]
+**Quests:** [[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]],[[2-Quests/Manthrak’s Malicious Steamroller\|Manthrak’s Malicious Steamroller]],[[2-Quests/Mascots Everywhere!\|Mascots Everywhere!]],[[2-Quests/In Search of the Forest Spirit\|In Search of the Forest Spirit]]
 
 # Relationships
 **Pets:** None/Unknown

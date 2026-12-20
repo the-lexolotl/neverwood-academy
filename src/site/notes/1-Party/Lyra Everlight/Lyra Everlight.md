@@ -1,5 +1,5 @@
 ---
-{"aliases":["Megan","Lyra"],"tags":["Category/Player"],"Player":"Megan","Role":"Player","level":4,"max_hp":23,"ac":11,"modifier":1,"pasperc":12,"Status":"Active","PlayerKnownLanguages":["Celestial","Common","Elvish","Primordial"],"char_race":"Variant Aasimar","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[The Merchant of Moons|The Merchant of Moons]]","[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk\|Up the Beanstalk]]","[[2-Quests/The Pub That Crawls\|The Pub That Crawls]]","[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College\|Silverquill College]]","[[2-World/Groups/Extracurricular Club/Performing Arts Society\|Performing Arts Society]]","[[Mage Tower Cheer Squad|Mage Tower Cheer Squad]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[Greta Gorunn]]"],"siblings":null,"image":"megan.png","char_role":"Player","char_college":"Silverquill","dg-pinned":true,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"pets":["[[Midnight](/img/user/2-Quests/The%20Missing%20Professor.md)","[[Orion]]"],"subclass":["Twilight Domain"],"speed_walk":"30 ft","speed_fly":"30 ft","speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":14,"pasinvest":11,"darkvis":"300 ft","school_year":2,"prof":2,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":10,"coin_gp":266,"coin_ep":4,"coin_sp":111,"coin_cp":130,"groupCup":"[[Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":1,"extracurricular":-1,"jobs":0,"popularity":3,"dg-path":"Party/Lyra Everlight/Lyra Everlight.md","permalink":"/party/lyra-everlight/lyra-everlight/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Megan","Lyra"],"tags":["Category/Player"],"Player":"Megan","Role":"Player","level":4,"max_hp":23,"ac":11,"modifier":1,"pasperc":12,"Status":"Active","PlayerKnownLanguages":["Celestial","Common","Elvish","Primordial"],"char_race":"Variant Aasimar","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[The Missing Professor|The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[The Merchant of Moons|The Merchant of Moons]]","[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk\|Up the Beanstalk]]","[[2-Quests/The Pub That Crawls\|The Pub That Crawls]]","[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College\|Silverquill College]]","[[2-World/Groups/Extracurricular Club/Performing Arts Society\|Performing Arts Society]]","[[Mage Tower Cheer Squad|Mage Tower Cheer Squad]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[Greta Gorunn]]"],"siblings":null,"image":"megan.png","char_role":"Player","char_college":"Silverquill","pets":["[[Midnight]]","[[Orion]]"],"subclass":["Twilight Domain"],"speed_walk":"30 ft","speed_fly":"30 ft","speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":14,"pasinvest":11,"darkvis":"300 ft","school_year":2,"prof":2,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":10,"coin_gp":266,"coin_ep":4,"coin_sp":111,"coin_cp":130,"groupCup":"[[Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":1,"extracurricular":-1,"jobs":0,"popularity":3}}
+{"aliases":["Megan","Lyra"],"tags":["Category/Player"],"Player":"Megan","Role":"Player","level":5,"max_hp":28,"ac":11,"modifier":1,"pasperc":12,"Status":"Active","PlayerKnownLanguages":["Celestial","Common","Elvish","Primordial"],"char_race":"Variant Aasimar","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[The Missing Professor|The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[The Merchant of Moons|The Merchant of Moons]]","[[2-Quests/What Happens Under The Oak Tree.md|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk.md|Up the Beanstalk]]","[[2-Quests/The Pub That Crawls.md|The Pub That Crawls]]","[[2-Quests/Secrets in Sedgemoor.md|Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye.md|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller.md|Manthrak’s Malicious Steamroller]]","[[Mascots Everywhere!]]","[[In Search of the Forest Spirit]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College.md|Silverquill College]]","[[2-World/Groups/Extracurricular Club/Performing Arts Society.md|Performing Arts Society]]","[[Mage Tower Cheer Squad|Mage Tower Cheer Squad]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[Greta Gorunn]]"],"siblings":null,"image":"megan.png","char_role":"Player","char_college":"Silverquill","dg-pinned":true,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"pets":["[[Midnight]]","[[Orion]]"],"subclass":["Twilight Domain"],"speed_walk":"30 ft","speed_fly":"30 ft","speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":15,"pasinvest":11,"darkvis":"300 ft","school_year":2,"prof":3,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":9,"coin_gp":279,"coin_ep":4,"coin_sp":111,"coin_cp":130,"groupCup":"[[Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":1,"extracurricular":-1,"jobs":0,"popularity":3,"dg-path":"Party/Lyra Everlight/Lyra Everlight.md","permalink":"/party/lyra-everlight/lyra-everlight/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Megan","Lyra"],"tags":["Category/Player"],"Player":"Megan","Role":"Player","level":5,"max_hp":28,"ac":11,"modifier":1,"pasperc":12,"Status":"Active","PlayerKnownLanguages":["Celestial","Common","Elvish","Primordial"],"char_race":"Variant Aasimar","char_class":"Cleric","char_gender":"Female","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[2-Quests/The Missing Professor|The Missing Professor]]","[[2-Quests/Whos goo|Whos goo]]","[[2-Quests/Heist the Records Room|Heist the Records Room]]","[[2-Quests/Miaukier Must Die!|Miaukier Must Die!]]","[[2-Quests/The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[2-Quests/The Merchant of Moons|The Merchant of Moons]]","[[2-Quests/What Happens Under The Oak Tree|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk|Up the Beanstalk]]","[[2-Quests/The Pub That Crawls|The Pub That Crawls]]","[[2-Quests/Secrets in Sedgemoor|Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller|Manthrak’s Malicious Steamroller]]","[[2-Quests/Mascots Everywhere!]]","[[2-Quests/In Search of the Forest Spirit]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Silverquill College|Silverquill College]]","[[2-World/Groups/Extracurricular Club/Performing Arts Society|Performing Arts Society]]","[[2-World/Groups/Extracurricular Club/Mage Tower Cheer Squad|Mage Tower Cheer Squad]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[2-World/People/Neverwood Academy/Students/1508/Greta Gorunn]]"],"siblings":null,"image":"z_Assets/character_art/Players/megan.png","char_role":"Player","char_college":"Silverquill","pets":["[[1-Party/Lyra Everlight/Midnight]]","[[1-Party/Lyra Everlight/Orion]]"],"subclass":["Twilight Domain"],"speed_walk":"30 ft","speed_fly":"30 ft","speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":15,"pasinvest":11,"darkvis":"300 ft","school_year":2,"prof":3,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":9,"coin_gp":279,"coin_ep":4,"coin_sp":111,"coin_cp":130,"groupCup":"[[z_Website/Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":1,"extracurricular":-1,"jobs":0,"popularity":3}}
 ---
 
 
@@ -11,7 +11,7 @@
 > ---|---|---|---|
 > **Race** | Variant Aasimar | **Gender** | Female |
 > **Class** | Cleric | **Subclass** | Twilight Domain | 
-> **Level** | 4 | **Status** | Alive |
+> **Level** | 5 | **Status** | Alive |
 > 
 > **Languages:** Celestial,Common,Elvish,Primordial 
 >  ###### Academic Information
@@ -25,10 +25,10 @@
 > ###### Stats & Senses
 > Stat  |  Value | Sense | Value |
 > ---|---|---|---|
-> **Max HP** | 23 | **Passive Perception** | 12 |
-> **AC** | 11 | **Passive Insight** | 14 |
+> **Max HP** | 28 | **Passive Perception** | 12 |
+> **AC** | 11 | **Passive Insight** | 15 |
 > **Initiative** | 1 | **Passive Investigation** | 11 |
-> **Proficiency** | 2 | **Darkvision** | 300 ft |
+> **Proficiency** | 3 | **Darkvision** | 300 ft |
 > ###### Movement
 > Travel Type | Distance | Jump Type | Distance |
 > ---|---|---|---|
@@ -73,28 +73,28 @@ Lyra’s ambition is simple in spirit, if not in practice: to become someone who
 | :----------: | :------: | :-------: | :----------: | :----------: | :----: | :------: |
 |    Score     |    8     |    13     |      10      |      12      |   15   |    19    |
 | Ability Mod  |    -1    |    +1     |      +0      |      +1      |   +2   |    +4    |
-| Saving Throw |    -1    |    +1     |      +0      |      +1      |  ● +4  |   ● +6   |
+| Saving Throw |    -1    |    +1     |      +0      |      +1      |  ● +5  |   ● +7   |
 
 |     | Mod | Skill           | Bonus |     |     | Mod | Skill          | Bonus |
 | --- | --- | --------------- | ----- | --- | --- | --- | -------------- | ----- |
-| ○   | Dex | Acrobatics      | +1    |     | ●   | Wis | Medicine       | +4    |
+| ○   | Dex | Acrobatics      | +1    |     | ●   | Wis | Medicine       | +5    |
 | ○   | Wis | Animal Handling | +2    |     | ○   | Int | Nature         | +1    |
 | ○   | Int | Arcana          | +1    |     | ○   | Wis | Perception     | +2    |
 | ○   | Str | Athletics       | -1    |     | ○   | Cha | Performance    | +4    |
-| ○   | Cha | Deception       | +4    |     | ●   | Cha | Persuasion     | +6    |
+| ○   | Cha | Deception       | +4    |     | ●   | Cha | Persuasion     | +7    |
 | ○   | Int | History         | +1    |     | ○   | Int | Religion       | +1    |
-| ●   | Wis | Insight         | +4    |     | ○   | Dex | Slight of Hand | +1    |
-| ●   | Cha | Intimidation    | +6    |     | ○   | Dex | Stealth        | +1    |
+| ●   | Wis | Insight         | +5    |     | ○   | Dex | Slight of Hand | +1    |
+| ●   | Cha | Intimidation    | +7    |     | ○   | Dex | Stealth        | +1    |
 | ○   | Int | Investigation   | +1    |     | ○   | Wis | Survival       | +2    |
 ## Other Skills/Proficiencies 
 - Resistance against Necrotic damage
 - Resistance against Radiant damage
-- Heavy Armour 
-- Light Armour 
-- Medium Armour 
+- Heavy Armour
+- Light Armour
+- Medium Armour
 - Shields
-- Martial Weapons 
-- Simple Weapons 
+- Martial Weapons
+- Simple Weapons
 
 ## Student Skill Points 
 
@@ -103,7 +103,7 @@ Lyra’s ambition is simple in spirit, if not in practice: to become someone who
 | 2 | 1 | -1 | `=this.jobs` | 3 |
 
 #### Boons
-**Popularity:** Your threshold for friendships is lowered by two points per extra point of popularity above 2, and your threshold for rivals is increased by two points per extra point of popularity. For example, a popularity of 4 has thresholds at 6 and -14.
+**Popularity:** Your threshold for friendships is lowered by one point per point of popularity above 2, and your threshold for rivals becomes one point more extreme per point of popularity above 2. For example, a popularity of 4 has thresholds at +3 and -7.
 
 # Student Dice
 ### Extracurricular - Once per tenday
@@ -119,32 +119,29 @@ Lyra’s ambition is simple in spirit, if not in practice: to become someone who
 
 | Platinum (pp)    | Gold (gp)        | Electrum (ep)    | Silver (sp)      | Copper (cp)      |
 | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
-| 10 | 266 | 4 | 111 | 130 |
+| 9 | 279 | 4 | 111 | 130 |
 ### Items
-> [!example]- Equipment (23)
-> [[3-Mechanics/CLI/items/driftglobe-xdmg\|Driftglobe]]
-> Potion of Advantage
-> [[3-Mechanics/CLI/items/potion-of-poison-xdmg\|Potion of Poison]]
+> [!example]- Equipment (20)
 > [[3-Mechanics/CLI/items/basic-poison-xphb\|Basic Poison]]
 > [[3-Mechanics/CLI/items/bedroll-xphb\|Bedroll]]
 > [[3-Mechanics/CLI/items/blanket-xphb\|Blanket]]
-> [[3-Mechanics/CLI/items/blanket-xphb\|Blanket]]
 > [[3-Mechanics/CLI/items/chain-shirt-xphb\|Chain Shirt]]
+> Charm of the Eldritch Eye
+> Cleric Cheat Plush
+> [[3-Mechanics/CLI/items/driftglobe-xdmg\|Driftglobe]]
 > [[3-Mechanics/CLI/items/holy-symbol-xphb\|Holy Symbol]]
 > [[3-Mechanics/CLI/items/ink-xphb\|Ink]] (1 ounce bottle)
 > [[3-Mechanics/CLI/items/ink-pen-xphb\|Ink Pen]]
-> Lyra's Dorm Room Key
 > [[3-Mechanics/CLI/items/mace-xphb\|Mace]]
-> Murgaxor, Daniel - Student Records
-> Murgaxor, Grenshel - Student Records
-> Murgaxor, Veyra - Student Records
-> Neverwood - First Year Uniform
-> [[3-Mechanics/CLI/items/oil-xphb\|Oil]]
-> [[3-Mechanics/CLI/items/potion-of-healing-xdmg\|Potion of Healing]]
+> Neverwood - Silverquill Uniform
+> [[3-Mechanics/CLI/items/oil-xphb\|Oil]] x 5
+> Potion of Advantage x 3
+> [[3-Mechanics/CLI/items/potion-of-poison-xdmg\|Potion of Poison]]
 > [[3-Mechanics/CLI/spells/shield-xphb\|Shield]]
+> Spell Scroll: Beacon of Hope
+> Strange Potion
 > [[3-Mechanics/CLI/items/tent-xphb\|Tent]]
 > [[3-Mechanics/CLI/items/weavers-tools-xphb\|Weaver's Tools]]
-> Whalebucks Free Meal Ticket
 
 > [!example]- Backpack (5)
 > [[3-Mechanics/CLI/items/blanket-xphb\|Blanket]]
@@ -154,7 +151,16 @@ Lyra’s ambition is simple in spirit, if not in practice: to become someone who
 > [[3-Mechanics/CLI/items/tinderbox-xphb\|Tinderbox]]
 
 > [!example]- Pouch (0)
-> 
+> *this container is empty*
+
+> [!example]- Not on D&D Beyond (7)
+> Lyra's Dorm Room Key
+> Murgaxor, Daniel - Student Records
+> Murgaxor, Grenshel - Student Records
+> Murgaxor, Veyra - Student Records
+> Neverwood - First Year Uniform
+> [[3-Mechanics/CLI/items/potion-of-healing-xdmg\|Potion of Healing]]
+> Whalebucks Free Meal Ticket
 
 ## Vault 
 ### Coin
@@ -170,7 +176,7 @@ Lyra’s ambition is simple in spirit, if not in practice: to become someone who
 
 **Groups:** [[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]],[[2-World/Groups/Colleges/Silverquill College\|Silverquill College]],[[2-World/Groups/Extracurricular Club/Performing Arts Society\|Performing Arts Society]],[[2-World/Groups/Extracurricular Club/Mage Tower Cheer Squad\|Mage Tower Cheer Squad]]
 
-**Quests:** [[2-Quests/The Missing Professor\|The Missing Professor]],[[2-Quests/Whos goo\|Whos goo]],[[2-Quests/Heist the Records Room\|Heist the Records Room]],[[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]],[[2-Quests/The Ballad of Chasey Lain\|The Ballad of Chasey Lain]],[[2-Quests/The Merchant of Moons\|The Merchant of Moons]],[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]],[[2-Quests/Up the Beanstalk\|Up the Beanstalk]],[[2-Quests/The Pub That Crawls\|The Pub That Crawls]],[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]
+**Quests:** [[2-Quests/The Missing Professor\|The Missing Professor]],[[2-Quests/Whos goo\|Whos goo]],[[2-Quests/Heist the Records Room\|Heist the Records Room]],[[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]],[[2-Quests/The Ballad of Chasey Lain\|The Ballad of Chasey Lain]],[[2-Quests/The Merchant of Moons\|The Merchant of Moons]],[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]],[[2-Quests/Up the Beanstalk\|Up the Beanstalk]],[[2-Quests/The Pub That Crawls\|The Pub That Crawls]],[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]],[[2-Quests/Manthrak’s Malicious Steamroller\|Manthrak’s Malicious Steamroller]],[[2-Quests/Mascots Everywhere!\|Mascots Everywhere!]],[[2-Quests/In Search of the Forest Spirit\|In Search of the Forest Spirit]]
 
 # Relationships
 **Pets:** [[1-Party/Lyra Everlight/Midnight\|Midnight]],[[1-Party/Lyra Everlight/Orion\|Orion]]

@@ -1,5 +1,5 @@
 ---
-{"aliases":["Kristy","Vigilius"],"tags":["Category/Player"],"Player":"Kristy","Role":"Player","char_role":"Player","image":"Kristy.png","level":4,"max_hp":23,"ac":15,"modifier":2,"pasperc":13,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language","Draconic","Primordial"],"char_race":"Dragonborn","char_class":"Monk","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[The Price of Integrity|The Price of Integrity]]","[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk\|Up the Beanstalk]]","[[2-Quests/The Restoration of Kollema Hall\|The Restoration of Kollema Hall]]","[[2-Quests/The Pub That Crawls\|The Pub That Crawls]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College\|Quandrix College]]","[[2-World/Groups/Extracurricular Club/Student-Mages of Faith\|Student-Mages of Faith]]"],"parents":["Corven Palamas","Elara Palamas"],"partner":null,"children":null,"enemies":null,"allies":null,"siblings":["Kabo Palamas","Eliania Palamas"],"obsidianUIMode":"preview","char_college":"Quandrix","dg-pinned":true,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"subclass":["Warrior of Mercy"],"speed_walk":"40 ft","speed_fly":null,"speed_swim":"20 ft","speed_climb":"20 ft","jump_stand_long":"6 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":15,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":2,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":5,"coin_gp":315,"coin_ep":4,"coin_sp":138,"coin_cp":100,"groupCup":"[[Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":1,"dg-path":"Party/Vigilius Palamas/Vigilius Palamas.md","permalink":"/party/vigilius-palamas/vigilius-palamas/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Kristy","Vigilius"],"tags":["Category/Player"],"Player":"Kristy","Role":"Player","char_role":"Player","image":"Kristy.png","level":4,"max_hp":23,"ac":15,"modifier":2,"pasperc":13,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language","Draconic","Primordial"],"char_race":"Dragonborn","char_class":"Monk","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[The Missing Professor|The Missing Professor](/img/user/2-Quests/The%20Missing%20Professor.md)","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[The Price of Integrity|The Price of Integrity]]","[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk\|Up the Beanstalk]]","[[2-Quests/The Restoration of Kollema Hall\|The Restoration of Kollema Hall]]","[[2-Quests/The Pub That Crawls\|The Pub That Crawls]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College\|Quandrix College]]","[[2-World/Groups/Extracurricular Club/Student-Mages of Faith\|Student-Mages of Faith]]"],"parents":["Corven Palamas","Elara Palamas"],"partner":null,"children":null,"enemies":null,"allies":null,"siblings":["Kabo Palamas","Eliania Palamas"],"obsidianUIMode":"preview","char_college":"Quandrix","subclass":["Warrior of Mercy"],"speed_walk":"40 ft","speed_fly":null,"speed_swim":"20 ft","speed_climb":"20 ft","jump_stand_long":"6 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":15,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":2,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":5,"coin_gp":315,"coin_ep":4,"coin_sp":138,"coin_cp":100,"groupCup":"[[Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":1}}
+{"aliases":["Kristy","Vigilius"],"tags":["Category/Player"],"Player":"Kristy","Role":"Player","char_role":"Player","image":"Kristy.png","level":5,"max_hp":28,"ac":15,"modifier":2,"pasperc":13,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language","Draconic","Primordial"],"char_race":"Dragonborn","char_class":"Monk","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[The Missing Professor|The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[The Price of Integrity|The Price of Integrity]]","[[2-Quests/What Happens Under The Oak Tree.md|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk.md|Up the Beanstalk]]","[[2-Quests/The Restoration of Kollema Hall.md|The Restoration of Kollema Hall]]","[[2-Quests/The Pub That Crawls.md|The Pub That Crawls]]","[[2-Quests/Nest of the Eldritch Eye.md|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller.md|Manthrak’s Malicious Steamroller]]","[[Mascots Everywhere!]]","[[In Search of the Forest Spirit]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College.md|Quandrix College]]","[[2-World/Groups/Extracurricular Club/Student-Mages of Faith.md|Student-Mages of Faith]]"],"parents":["Corven Palamas","Elara Palamas"],"partner":null,"children":null,"enemies":null,"allies":null,"siblings":["Kabo Palamas","Eliania Palamas"],"obsidianUIMode":"preview","char_college":"Quandrix","dg-pinned":true,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"subclass":["Warrior of Mercy"],"speed_walk":"40 ft","speed_fly":null,"speed_swim":"20 ft","speed_climb":"20 ft","jump_stand_long":"6 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":16,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":3,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":5,"coin_gp":320,"coin_ep":4,"coin_sp":138,"coin_cp":100,"groupCup":"[[Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":1,"dg-path":"Party/Vigilius Palamas/Vigilius Palamas.md","permalink":"/party/vigilius-palamas/vigilius-palamas/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Kristy","Vigilius"],"tags":["Category/Player"],"Player":"Kristy","Role":"Player","char_role":"Player","image":"z_Assets/character_art/Players/Kristy.png","level":5,"max_hp":28,"ac":15,"modifier":2,"pasperc":13,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language","Draconic","Primordial"],"char_race":"Dragonborn","char_class":"Monk","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[2-Quests/The Missing Professor|The Missing Professor]]","[[2-Quests/Whos goo|Whos goo]]","[[2-Quests/Heist the Records Room|Heist the Records Room]]","[[2-Quests/Miaukier Must Die!|Miaukier Must Die!]]","[[2-Quests/The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[2-Quests/The Price of Integrity|The Price of Integrity]]","[[2-Quests/What Happens Under The Oak Tree|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk|Up the Beanstalk]]","[[2-Quests/The Restoration of Kollema Hall|The Restoration of Kollema Hall]]","[[2-Quests/The Pub That Crawls|The Pub That Crawls]]","[[2-Quests/Nest of the Eldritch Eye|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller|Manthrak’s Malicious Steamroller]]","[[2-Quests/Mascots Everywhere!]]","[[2-Quests/In Search of the Forest Spirit]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College|Quandrix College]]","[[2-World/Groups/Extracurricular Club/Student-Mages of Faith|Student-Mages of Faith]]"],"parents":["Corven Palamas","Elara Palamas"],"partner":null,"children":null,"enemies":null,"allies":null,"siblings":["Kabo Palamas","Eliania Palamas"],"obsidianUIMode":"preview","char_college":"Quandrix","subclass":["Warrior of Mercy"],"speed_walk":"40 ft","speed_fly":null,"speed_swim":"20 ft","speed_climb":"20 ft","jump_stand_long":"6 ft","jump_run_long":"13 ft","jump_stand_high":"2 ft","jump_run_high":"4 ft","pasinsight":16,"pasinvest":9,"darkvis":"60 ft","school_year":2,"prof":3,"carry_cap":"195 lbs","push_cap":"390 lbs","coin_pp":5,"coin_gp":320,"coin_ep":4,"coin_sp":138,"coin_cp":100,"groupCup":"[[z_Website/Group Cup Challenge|Group 3]]","studiedLearning":2,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":1}}
 ---
 
 
@@ -11,7 +11,7 @@
 > ---|---|---|---|
 > **Race** | Dragonborn | **Gender** | Male |
 > **Class** | Monk | **Subclass** | Warrior of Mercy | 
-> **Level** | 4 | **Status** | Alive |
+> **Level** | 5 | **Status** | Alive |
 > 
 > **Languages:** Common,Common Sign Language,Draconic,Primordial 
 >  ###### Academic Information
@@ -25,10 +25,10 @@
 > ###### Stats & Senses
 > Stat  |  Value | Sense | Value |
 > ---|---|---|---|
-> **Max HP** | 23 | **Passive Perception** | 13 |
-> **AC** | 15 | **Passive Insight** | 15 |
+> **Max HP** | 28 | **Passive Perception** | 13 |
+> **AC** | 15 | **Passive Insight** | 16 |
 > **Initiative** | 2 | **Passive Investigation** | 9 |
-> **Proficiency** | 2 | **Darkvision** | 60 ft |
+> **Proficiency** | 3 | **Darkvision** | 60 ft |
 > ###### Movement
 > Travel Type | Distance | Jump Type | Distance |
 > ---|---|---|---|
@@ -69,28 +69,28 @@ Looking ahead, Vigilius no longer seeks answers buried in the past, but purpose 
 | :----------: | :------: | :-------: | :----------: | :----------: | :----: | :------: |
 |    Score     |    13    |    15     |      11      |      8       |   17   |    12    |
 | Ability Mod  |    +1    |    +2     |      +0      |      -1      |   +3   |    +1    |
-| Saving Throw |   ● +3   |   ● +4    |      +0      |      -1      |   +3   |    +1    |
+| Saving Throw |   ● +4   |   ● +5    |      +0      |      -1      |   +3   |    +1    |
 
 |     | Mod | Skill           | Bonus |     |     | Mod | Skill          | Bonus |
 | --- | --- | --------------- | ----- | --- | --- | --- | -------------- | ----- |
-| ●   | Dex | Acrobatics      | +4    |     | ●   | Wis | Medicine       | +5    |
-| ○   | Wis | Animal Handling | +3    |     | ●   | Int | Nature         | +1    |
-| ●   | Int | Arcana          | +1    |     | ○   | Wis | Perception     | +3    |
+| ●   | Dex | Acrobatics      | +5    |     | ●   | Wis | Medicine       | +6    |
+| ○   | Wis | Animal Handling | +3    |     | ●   | Int | Nature         | +2    |
+| ●   | Int | Arcana          | +2    |     | ○   | Wis | Perception     | +3    |
 | ○   | Str | Athletics       | +1    |     | ○   | Cha | Performance    | +1    |
 | ○   | Cha | Deception       | +1    |     | ○   | Cha | Persuasion     | +1    |
-| ●   | Int | History         | +1    |     | ○   | Int | Religion       | -1    |
-| ●   | Wis | Insight         | +5    |     | ○   | Dex | Slight of Hand | +2    |
+| ●   | Int | History         | +2    |     | ○   | Int | Religion       | -1    |
+| ●   | Wis | Insight         | +6    |     | ○   | Dex | Slight of Hand | +2    |
 | ○   | Cha | Intimidation    | +1    |     | ○   | Dex | Stealth        | +2    |
 | ○   | Int | Investigation   | -1    |     | ○   | Wis | Survival       | +3    |
 ## Other Skills/Proficiencies 
 - Resistance against Fire
-- Crossbow
-- Hand
+- Advantage on Death Saving Throws
+- Hand Crossbow
 - Scimitar
 - Shortsword
 - Simple Weapons
-- Cook's Utensils 
-- Herbalism Kit 
+- Cook's Utensils
+- Herbalism Kit
 - Tinker's Tools
 
 ## Student Skill Points 
@@ -106,7 +106,7 @@ Looking ahead, Vigilius no longer seeks answers buried in the past, but purpose 
 ### Extracurricular - Once per tenday
 - [ ]  Religion ([[2-World/Groups/Extracurricular Club/Student-Mages of Faith\|Student-Mages of Faith]])
 ### Single Use
-- [ ] 
+- [ ]  Investigation 
 
 # Inventory
 *Carrying Capacity: 195 lbs*
@@ -115,34 +115,26 @@ Looking ahead, Vigilius no longer seeks answers buried in the past, but purpose 
 
 | Platinum (pp)    | Gold (gp)        | Electrum (ep)    | Silver (sp)      | Copper (cp)      |
 | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
-| 5 | 315 | 4 | 138 | 100 |
+| 5 | 320 | 4 | 138 | 100 |
 ### Items
-> [!example]- Equipment (25)
-> [[3-Mechanics/CLI/items/potion-of-pugilism-xdmg\|Potion of Pugilism]]
-> A Scrap of Paper With a Code (5/6) 
-> A blue knit hat that looks a bit like a bottle folding in on itself 
-> A history of Dragonborn tribes in Tymanther 
-> Abacus 
+> [!example]- Equipment (17)
 > [[3-Mechanics/CLI/items/bedroll-xphb\|Bedroll]]
-> Bunch of magic flowers 
+> Book of GRIFFT Lift Vouchers
 > [[3-Mechanics/CLI/items/cloak-of-billowing-xdmg\|Cloak of Billowing]]
-> [[3-Mechanics/CLI/items/dagger-xphb\|Dagger]]
-> [[3-Mechanics/CLI/items/dagger-xphb\|Dagger]]
-> [[3-Mechanics/CLI/items/dagger-xphb\|Dagger]]
-> [[3-Mechanics/CLI/items/dagger-xphb\|Dagger]]
-> [[3-Mechanics/CLI/items/dagger-xphb\|Dagger]]
+> [[3-Mechanics/CLI/items/dagger-xphb\|Dagger]] x 5
 > [[3-Mechanics/CLI/items/hooded-lantern-xphb\|Hooded Lantern]]
 > [[3-Mechanics/CLI/items/horn-xphb\|Horn]]
 > [[3-Mechanics/CLI/items/ink-xphb\|Ink]] (1 ounce bottle)
 > [[3-Mechanics/CLI/items/ink-pen-xphb\|Ink Pen]]
-> Neverwood - First Year Uniform 
-> Neverwood Pennant 
+> Neverwood - First Year Uniform
+> Neverwood - Quandrix Uniform
+> [[3-Mechanics/CLI/items/potion-of-pugilism-xdmg\|Potion of Pugilism]]
 > [[3-Mechanics/CLI/items/spear-xphb\|Spear]]
 > Spell Scroll: [[3-Mechanics/CLI/spells/detect-magic-xphb\|Detect Magic]]
+> Strixhaven Pennant
 > [[3-Mechanics/CLI/items/tent-xphb\|Tent]]
 > [[3-Mechanics/CLI/items/tinkers-tools-xphb\|Tinker's Tools]]
-> Vigilius's Dorm Room Key 
-> Whalebucks Free Meal Ticket
+> Vigilius's Dorm Room Key
 
 > [!example]- Backpack (5)
 > [[3-Mechanics/CLI/items/bedroll-xphb\|Bedroll]]
@@ -150,6 +142,15 @@ Looking ahead, Vigilius no longer seeks answers buried in the past, but purpose 
 > [[3-Mechanics/CLI/items/tinderbox-xphb\|Tinderbox]]
 > [[3-Mechanics/CLI/items/torch-xphb\|Torch]]
 > [[3-Mechanics/CLI/items/waterskin-xphb\|Waterskin]]
+
+> [!example]- Not on D&D Beyond (7)
+> A Scrap of Paper With a Code (5/6)
+> A blue knit hat that looks a bit like a bottle folding in on itself
+> A history of Dragonborn tribes in Tymanther
+> Abacus
+> Bunch of magic flowers
+> Neverwood Pennant
+> Whalebucks Free Meal Ticket
 
 ## Vault 
 ### Coin
@@ -165,7 +166,7 @@ Looking ahead, Vigilius no longer seeks answers buried in the past, but purpose 
 
 **Groups:** [[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]],[[2-World/Groups/Colleges/Quandrix College\|Quandrix College]],[[2-World/Groups/Extracurricular Club/Student-Mages of Faith\|Student-Mages of Faith]]
 
-**Quests:** [[2-Quests/The Missing Professor\|The Missing Professor]],[[2-Quests/Whos goo\|Whos goo]],[[2-Quests/Heist the Records Room\|Heist the Records Room]],[[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]],[[2-Quests/The Ballad of Chasey Lain\|The Ballad of Chasey Lain]],[[2-Quests/The Price of Integrity\|The Price of Integrity]],[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]],[[2-Quests/Up the Beanstalk\|Up the Beanstalk]],[[2-Quests/The Restoration of Kollema Hall\|The Restoration of Kollema Hall]],[[2-Quests/The Pub That Crawls\|The Pub That Crawls]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]
+**Quests:** [[2-Quests/The Missing Professor\|The Missing Professor]],[[2-Quests/Whos goo\|Whos goo]],[[2-Quests/Heist the Records Room\|Heist the Records Room]],[[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]],[[2-Quests/The Ballad of Chasey Lain\|The Ballad of Chasey Lain]],[[2-Quests/The Price of Integrity\|The Price of Integrity]],[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]],[[2-Quests/Up the Beanstalk\|Up the Beanstalk]],[[2-Quests/The Restoration of Kollema Hall\|The Restoration of Kollema Hall]],[[2-Quests/The Pub That Crawls\|The Pub That Crawls]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]],[[2-Quests/Manthrak’s Malicious Steamroller\|Manthrak’s Malicious Steamroller]],[[2-Quests/Mascots Everywhere!\|Mascots Everywhere!]],[[2-Quests/In Search of the Forest Spirit\|In Search of the Forest Spirit]]
 
 # Relationships
 **Pets:** None/Unknown

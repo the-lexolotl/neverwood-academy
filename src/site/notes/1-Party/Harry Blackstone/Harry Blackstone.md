@@ -1,5 +1,5 @@
 ---
-{"aliases":["Ross","Harry"],"tags":["Category/Player"],"Player":"Ross","Role":"Player","level":4,"max_hp":26,"ac":11,"modifier":1,"pasperc":11,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language"],"char_race":"Human","char_class":"Wizard","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[Sigma Mail|Sigma Mail]]","[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk\|Up the Beanstalk]]","[[Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College\|Quandrix College]]","[[Neverwood Times|Neverwood Times]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[Cadoras Damellawar]]"],"siblings":["[[Adalynn Blackstone]]"],"image":"Ross.png","char_role":"Player","char_college":"Quandrix","dg-pinned":true,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"pets":["[[Socks](/img/user/2-Quests/The%20Missing%20Professor.md)"],"grandparents":["[[Reynard Blackstone]]"],"subclass":["Order of Scribes"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":13,"pasinvest":17,"darkvis":null,"school_year":3,"prof":2,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":5,"coin_gp":648,"coin_ep":4,"coin_sp":3,"coin_cp":97,"groupCup":"[[Group Cup Challenge|Group 1]]","studiedLearning":3,"appliedLearning":3,"extracurricular":0,"jobs":2,"popularity":-3,"dg-path":"Party/Harry Blackstone/Harry Blackstone.md","permalink":"/party/harry-blackstone/harry-blackstone/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Ross","Harry"],"tags":["Category/Player"],"Player":"Ross","Role":"Player","level":4,"max_hp":26,"ac":11,"modifier":1,"pasperc":11,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language"],"char_race":"Human","char_class":"Wizard","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[The Missing Professor|The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[Sigma Mail|Sigma Mail]]","[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk\|Up the Beanstalk]]","[[Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College\|Quandrix College]]","[[Neverwood Times|Neverwood Times]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[Cadoras Damellawar]]"],"siblings":["[[Adalynn Blackstone]]"],"image":"Ross.png","char_role":"Player","char_college":"Quandrix","pets":["[[Socks]]"],"grandparents":["[[Reynard Blackstone]]"],"subclass":["Order of Scribes"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":13,"pasinvest":17,"darkvis":null,"school_year":3,"prof":2,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":5,"coin_gp":648,"coin_ep":4,"coin_sp":3,"coin_cp":97,"groupCup":"[[Group Cup Challenge|Group 1]]","studiedLearning":3,"appliedLearning":3,"extracurricular":0,"jobs":2,"popularity":-3}}
+{"aliases":["Ross","Harry"],"tags":["Category/Player"],"Player":"Ross","Role":"Player","level":5,"max_hp":32,"ac":11,"modifier":1,"pasperc":11,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language","Draconic"],"char_race":"Human","char_class":"Wizard","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[The Missing Professor|The Missing Professor]]","[[Whos goo|Whos goo]]","[[Heist the Records Room|Heist the Records Room]]","[[Miaukier Must Die!|Miaukier Must Die!]]","[[The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[Sigma Mail|Sigma Mail]]","[[2-Quests/What Happens Under The Oak Tree.md|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk.md|Up the Beanstalk]]","[[Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye.md|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller.md|Manthrak’s Malicious Steamroller]]","[[In Search of the Forest Spirit]]"],"Connected_Groups":["[[Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College.md|Quandrix College]]","[[Neverwood Times|Neverwood Times]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[Cadoras Damellawar]]"],"siblings":["[[Adalynn Blackstone]]"],"image":"Ross.png","char_role":"Player","char_college":"Quandrix","dg-pinned":true,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-show-toc":true,"pets":["[[Socks]]"],"grandparents":["[[Reynard Blackstone]]"],"subclass":["Order of Scribes"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":14,"pasinvest":20,"darkvis":null,"school_year":2,"prof":3,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":0,"coin_gp":3,"coin_ep":4,"coin_sp":8,"coin_cp":97,"groupCup":"[[Group Cup Challenge|Group 1]]","studiedLearning":3,"appliedLearning":3,"extracurricular":0,"jobs":2,"popularity":-3,"dg-path":"Party/Harry Blackstone/Harry Blackstone.md","permalink":"/party/harry-blackstone/harry-blackstone/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Ross","Harry"],"tags":["Category/Player"],"Player":"Ross","Role":"Player","level":5,"max_hp":32,"ac":11,"modifier":1,"pasperc":11,"Status":"Active","PlayerKnownLanguages":["Common","Common Sign Language","Draconic"],"char_race":"Human","char_class":"Wizard","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[2-Quests/The Missing Professor|The Missing Professor]]","[[2-Quests/Whos goo|Whos goo]]","[[2-Quests/Heist the Records Room|Heist the Records Room]]","[[2-Quests/Miaukier Must Die!|Miaukier Must Die!]]","[[2-Quests/The Ballad of Chasey Lain|The Ballad of Chasey Lain]]","[[2-Quests/Sigma Mail|Sigma Mail]]","[[2-Quests/What Happens Under The Oak Tree|What Happens Under The Oak Tree]]","[[2-Quests/Up the Beanstalk|Up the Beanstalk]]","[[2-Quests/Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller|Manthrak’s Malicious Steamroller]]","[[2-Quests/In Search of the Forest Spirit]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Quandrix College|Quandrix College]]","[[2-World/Groups/Extracurricular Club/Neverwood Times|Neverwood Times]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":["[[2-World/People/Neverwood Academy/Students/1508/Cadoras Damellawar]]"],"siblings":["[[2-World/People/Other/Family/Adalynn Blackstone]]"],"image":"z_Assets/character_art/Players/Ross.png","char_role":"Player","char_college":"Quandrix","pets":["[[1-Party/Harry Blackstone/Socks]]"],"grandparents":["[[2-World/People/Other/Family/Reynard Blackstone]]"],"subclass":["Order of Scribes"],"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"4 ft","jump_run_long":"8 ft","jump_stand_high":"1 ft","jump_run_high":"2 ft","pasinsight":14,"pasinvest":20,"darkvis":null,"school_year":2,"prof":3,"carry_cap":"120 lbs","push_cap":"240 lbs","coin_pp":0,"coin_gp":3,"coin_ep":4,"coin_sp":8,"coin_cp":97,"groupCup":"[[z_Website/Group Cup Challenge|Group 1]]","studiedLearning":3,"appliedLearning":3,"extracurricular":0,"jobs":2,"popularity":-3}}
 ---
 
 
@@ -11,24 +11,24 @@
 > ---|---|---|---|
 > **Race** | Human | **Gender** | Male |
 > **Class** | Wizard | **Subclass** | Order of Scribes | 
-> **Level** | 4 | **Status** | Alive |
+> **Level** | 5 | **Status** | Alive |
 > 
-> **Languages:** Common,Common Sign Language 
+> **Languages:** Common,Common Sign Language,Draconic 
 >  ###### Academic Information
 > Stat  |  Value |
 > ---|---|
 > **College** | Quandrix | 
-> **Academic Year** | 3 |
+> **Academic Year** | 2 |
 > **Cup Challenge:** | [[z_Website/Group Cup Challenge\|Group 1]] |
 > **Counsellor 1:** | [[2-World/People/Neverwood Academy/Staff/Quandrix/Adrix\|Adrix]] | 
 > **Counsellor 2:** | [[2-World/People/Neverwood Academy/Staff/Quandrix/Nev\|Nev]] |
 > ###### Stats & Senses
 > Stat  |  Value | Sense | Value |
 > ---|---|---|---|
-> **Max HP** | 26 | **Passive Perception** | 11 |
-> **AC** | 11 | **Passive Insight** | 13 |
-> **Initiative** | 1 | **Passive Investigation** | 17 |
-> **Proficiency** | 2 | **Darkvision** | None |
+> **Max HP** | 32 | **Passive Perception** | 11 |
+> **AC** | 11 | **Passive Insight** | 14 |
+> **Initiative** | 1 | **Passive Investigation** | 20 |
+> **Proficiency** | 3 | **Darkvision** | None |
 > ###### Movement
 > Travel Type | Distance | Jump Type | Distance |
 > ---|---|---|---|
@@ -72,24 +72,25 @@ When he imagines the future, Harry sees himself as a scholar and protector, honi
 | :----------: | :------: | :-------: | :----------: | :----------: | :----: | :------: |
 |    Score     |    8     |    13     |      14      |      18      |   12   |    13    |
 | Ability Mod  |    -1    |    +1     |      +2      |      +4      |   +1   |    +1    |
-| Saving Throw |    -1    |    +1     |      +2      |     ● +6     |  ● +3  |    +1    |
+| Saving Throw |    -1    |    +1     |      +2      |     ● +7     |  ● +4  |    +1    |
 
 |     | Mod | Skill           | Bonus |     |     | Mod | Skill          | Bonus |
 | --- | --- | --------------- | ----- | --- | --- | --- | -------------- | ----- |
 | ○   | Dex | Acrobatics      | +1    |     | ○   | Wis | Medicine       | +1    |
-| ○   | Wis | Animal Handling | +1    |     | ●   | Int | Nature         | +6    |
-| ●   | Int | Arcana          | +6    |     | ○   | Wis | Perception     | +1    |
+| ○   | Wis | Animal Handling | +1    |     | ●   | Int | Nature         | +7    |
+| ●   | Int | Arcana          | +7    |     | ○   | Wis | Perception     | +1    |
 | ○   | Str | Athletics       | -1    |     | ○   | Cha | Performance    | +1    |
 | ○   | Cha | Deception       | +1    |     | ○   | Cha | Persuasion     | +1    |
 | ○   | Int | History         | +4    |     | ○   | Int | Religion       | +4    |
-| ●   | Wis | Insight         | +3    |     | ○   | Dex | Slight of Hand | +1    |
-| ○   | Cha | Intimidation    | +1    |     | ●   | Dex | Stealth        | +3    |
-| ★   | Int | Investigation   | +8    |     | ○   | Wis | Survival       | +1    |
+| ●   | Wis | Insight         | +4    |     | ○   | Dex | Slight of Hand | +1    |
+| ○   | Cha | Intimidation    | +1    |     | ●   | Dex | Stealth        | +4    |
+| ★   | Int | Investigation   | +10   |     | ○   | Wis | Survival       | +1    |
 ## Other Skills/Proficiencies 
-- Simple Weapons 
-- Alchemist's Supplies 
-- Jeweller's Tools 
-- Woodcarver's Tools 
+- Advantage on Constitution saves to maintain Concentration
+- Simple Weapons
+- Alchemist's Supplies
+- Jeweller's Tools
+- Woodcarver's Tools
 
 ## Student Skill Points 
 
@@ -118,42 +119,59 @@ When he imagines the future, Harry sees himself as a scholar and protector, honi
 
 | Platinum (pp)    | Gold (gp)        | Electrum (ep)    | Silver (sp)      | Copper (cp)      |
 | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
-| 5 | 648 | 4 | 3 | 97 |
+| `= this.coin_pp` | 3 | 4 | 8 | 97 |
 ### Items
-> [!example]- Equipment (25)
-> Potion of Gaseous Form
-> Basic Poison
-> Bedroll
-> Blanket
-> Book
+> [!example]- Equipment (31)
+> Abacus
+> Bedroll x 2
+> Blanket x 2
+> Charm of the Eldritch Eye
+> Clockwork Amulet
+> Component Pouch
 > Dagger
+> Eyeball Compass
+> Gold Ring x 3
 > Handaxe
 > Hat of Wizardry
+> Holy Water
+> Neverwood - Quandrix Uniform
+> Oil x 2
+> Perfume of Bewitching
+> Potion of Comprehension
+> Potion of Healing x 3
+> Quarterstaff
+> Rations x 13
+> Spellbook
+> Spell Scroll: Beacon of Hope
+> Spell Scroll: Burning Hands
+> Spell Scroll: Cloud of Daggers
+> Spell Scroll: Fog Cloud
+> Spell Scroll: Longstrider
+> Spell Scroll: Slow
+> Spell Scroll: Unseen Servant
+> Tent
+> Tinker's Tools
+> Wand of Pyrotechnics
+> Wizard Cheat Plush
+
+> [!example]- Backpack (6)
+> Book
 > Ink
 > Ink Pen
-> Ink Pen
 > Lamp
-> Oil
-> Parchment
-> Potion of Comprehension
-> Quarterstaff
-> Rations
-> Rope
-> Spell Scroll: Burning Hands
-> Spell Scroll: Slow
-> Spellbook
-> Tent
+> Parchment x 10
 > Tinderbox
-> Wand of Pyrotechnics
+
+> [!example]- Not on D&D Beyond (9)
+> Potion of Gaseous Form
+> Basic Poison
+> Rope
 > Book of Arcane Theory
 > School Uniform
 > A book on Aganazzar of [[2-World/Hubs/Neverwinter\|Neverwinter]] (Evocation specialist)
 > A notebook with handwritten notes on animating objects
 > "Goops, Goos and Gunk" – a book on magical slimes and oozes
 > Burning hands spell scroll (1st level)
-
-> [!example]- Backpack (0)
-> *this container is empty*
 
 ## Vault 
 ### Coin
@@ -181,14 +199,14 @@ When he imagines the future, Harry sees himself as a scholar and protector, honi
 
 **Groups:** [[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]],[[2-World/Groups/Colleges/Quandrix College\|Quandrix College]],[[2-World/Groups/Extracurricular Club/Neverwood Times\|Neverwood Times]]
 
-**Quests:** [[2-Quests/The Missing Professor\|The Missing Professor]],[[2-Quests/Whos goo\|Whos goo]],[[2-Quests/Heist the Records Room\|Heist the Records Room]],[[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]],[[2-Quests/The Ballad of Chasey Lain\|The Ballad of Chasey Lain]],[[2-Quests/Sigma Mail\|Sigma Mail]],[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]],[[2-Quests/Up the Beanstalk\|Up the Beanstalk]],[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]
+**Quests:** [[2-Quests/The Missing Professor\|The Missing Professor]],[[2-Quests/Whos goo\|Whos goo]],[[2-Quests/Heist the Records Room\|Heist the Records Room]],[[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]],[[2-Quests/The Ballad of Chasey Lain\|The Ballad of Chasey Lain]],[[2-Quests/Sigma Mail\|Sigma Mail]],[[2-Quests/What Happens Under The Oak Tree\|What Happens Under The Oak Tree]],[[2-Quests/Up the Beanstalk\|Up the Beanstalk]],[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]],[[2-Quests/Manthrak’s Malicious Steamroller\|Manthrak’s Malicious Steamroller]],[[2-Quests/In Search of the Forest Spirit\|In Search of the Forest Spirit]]
 
 
 # Relationships
 **Pets:** [[1-Party/Harry Blackstone/Socks\|Socks]]
-**Grandparents:** [[2-World/People/Other/Reynard Blackstone\|Reynard Blackstone]]
+**Grandparents:** [[2-World/People/Other/Family/Reynard Blackstone\|Reynard Blackstone]]
 **Parents** - None/Unknown
-**Siblings** - [[2-World/People/Other/Adalynn Blackstone\|Adalynn Blackstone]]
+**Siblings** - [[2-World/People/Other/Family/Adalynn Blackstone\|Adalynn Blackstone]]
 **Partner** - None/Unknown
 **Children** - None/Unknown
 **Allies** - [[2-World/People/Neverwood Academy/Students/1508/Cadoras Damellawar\|Cadoras Damellawar]]

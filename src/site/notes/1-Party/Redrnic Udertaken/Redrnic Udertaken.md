@@ -1,5 +1,5 @@
 ---
-{"aliases":["Redrnic","Red"],"tags":["Category/Player"],"Player":"Cameron","Role":"Player","Status":"Active","PlayerKnownLanguages":["Common","Goblin"],"char_role":"Player","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[The Pub That Crawls]]","[[Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]]","[[2-World/Groups/Colleges/Lorehold College\|Lorehold College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild\|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"pets":null,"image":"Redrnic 1.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-pinned":true,"dg-show-toc":true,"level":4,"char_race":"Minotaur","char_college":"Lorehold","school_year":2,"char_class":["Barbarian","Blood Hunter"],"subclass":null,"ac":12,"max_hp":39,"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"8.5 ft","jump_run_long":"17 ft","jump_stand_high":"3 ft","jump_run_high":"6 ft","pasperc":9,"pasinvest":11,"pasinsight":9,"darkvis":null,"prof":2,"modifier":0,"carry_cap":"255 lbs","push_cap":"510 lbs","coin_pp":0,"coin_gp":175,"coin_ep":0,"coin_sp":38,"coin_cp":23,"groupCup":"[[Group Cup Challenge|Group 2](/img/user/2-Quests/The%20Pub%20That%20Crawls.md)","studiedLearning":-1,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":4,"dg-path":"Party/Redrnic Udertaken/Redrnic Udertaken.md","permalink":"/party/redrnic-udertaken/redrnic-udertaken/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Redrnic","Red"],"tags":["Category/Player"],"Player":"Cameron","Role":"Player","Status":"Active","PlayerKnownLanguages":["Common","Goblin"],"char_role":"Player","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[The Pub That Crawls]]","[[Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]]","[[2-World/Groups/Colleges/Lorehold College\|Lorehold College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild\|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"pets":null,"image":"Redrnic 1.png","level":4,"char_race":"Minotaur","char_college":"Lorehold","school_year":2,"char_class":["Barbarian","Blood Hunter"],"subclass":null,"ac":12,"max_hp":39,"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"8.5 ft","jump_run_long":"17 ft","jump_stand_high":"3 ft","jump_run_high":"6 ft","pasperc":9,"pasinvest":11,"pasinsight":9,"darkvis":null,"prof":2,"modifier":0,"carry_cap":"255 lbs","push_cap":"510 lbs","coin_pp":0,"coin_gp":175,"coin_ep":0,"coin_sp":38,"coin_cp":23,"groupCup":"[[Group Cup Challenge|Group 2](/img/user/2-Quests/The%20Pub%20That%20Crawls.md)","studiedLearning":-1,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":4}}
+{"aliases":["Redrnic","Red"],"tags":["Category/Player"],"Player":"Cameron","Role":"Player","Status":"Active","PlayerKnownLanguages":["Common","Goblin"],"char_role":"Player","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[2-Quests/The Pub That Crawls|The Pub That Crawls]]","[[Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye.md|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller.md|Manthrak’s Malicious Steamroller]]","[[In Search of the Forest Spirit]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508.md|Cohort of 1508]]","[[2-World/Groups/Colleges/Lorehold College.md|Lorehold College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild.md|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"pets":null,"image":"Redrnic 1.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-pinned":true,"dg-show-toc":true,"level":5,"char_race":"Minotaur","char_college":"Lorehold","school_year":2,"char_class":["Barbarian","Blood Hunter"],"subclass":["Order of the Ghostslayer"],"ac":12,"max_hp":47,"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"8.5 ft","jump_run_long":"17 ft","jump_stand_high":"3 ft","jump_run_high":"6 ft","pasperc":9,"pasinvest":11,"pasinsight":9,"darkvis":null,"prof":3,"modifier":0,"carry_cap":"255 lbs","push_cap":"510 lbs","coin_pp":0,"coin_gp":175,"coin_ep":0,"coin_sp":38,"coin_cp":23,"groupCup":"[[Group Cup Challenge|Group 2]]","studiedLearning":-1,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":4,"dg-path":"Party/Redrnic Udertaken/Redrnic Udertaken.md","permalink":"/party/redrnic-udertaken/redrnic-udertaken/","pinned":true,"dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgShowToc":true,"dgPassFrontmatter":true,"dg-note-properties":{"aliases":["Redrnic","Red"],"tags":["Category/Player"],"Player":"Cameron","Role":"Player","Status":"Active","PlayerKnownLanguages":["Common","Goblin"],"char_role":"Player","char_gender":"Male","char_status":"Alive","char_age":"Young Adult","Connected_Quests":["[[2-Quests/The Pub That Crawls|The Pub That Crawls]]","[[2-Quests/Secrets in Sedgemoor]]","[[2-Quests/Nest of the Eldritch Eye|Nest of the Eldritch Eye]]","[[2-Quests/Manthrak’s Malicious Steamroller|Manthrak’s Malicious Steamroller]]","[[2-Quests/In Search of the Forest Spirit]]"],"Connected_Groups":["[[2-World/Groups/Academic Cohorts/Cohort of 1508|Cohort of 1508]]","[[2-World/Groups/Colleges/Lorehold College|Lorehold College]]","[[2-World/Groups/Neverwood Guilds/Adventuring Guild|Adventuring Guild]]"],"parents":null,"partner":null,"children":null,"enemies":null,"allies":null,"siblings":null,"pets":null,"image":"z_Assets/character_art/Players/Redrnic 1.png","level":5,"char_race":"Minotaur","char_college":"Lorehold","school_year":2,"char_class":["Barbarian","Blood Hunter"],"subclass":["Order of the Ghostslayer"],"ac":12,"max_hp":47,"speed_walk":"30 ft","speed_fly":null,"speed_swim":"15 ft","speed_climb":"15 ft","jump_stand_long":"8.5 ft","jump_run_long":"17 ft","jump_stand_high":"3 ft","jump_run_high":"6 ft","pasperc":9,"pasinvest":11,"pasinsight":9,"darkvis":null,"prof":3,"modifier":0,"carry_cap":"255 lbs","push_cap":"510 lbs","coin_pp":0,"coin_gp":175,"coin_ep":0,"coin_sp":38,"coin_cp":23,"groupCup":"[[z_Website/Group Cup Challenge|Group 2]]","studiedLearning":-1,"appliedLearning":3,"extracurricular":-1,"jobs":0,"popularity":4}}
 ---
 
 
@@ -10,8 +10,8 @@
 > Stat  |  Value | Stat | Value |
 > ---|---|---|---|
 > **Race** | Minotaur | **Gender** | Male |
-> **Class** | Barbarian,Blood Hunter | **Subclass** | `= this.subclass` | 
-> **Level** | 4 | **Status** | Alive |
+> **Class** | Barbarian,Blood Hunter | **Subclass** | Order of the Ghostslayer | 
+> **Level** | 5 | **Status** | Alive |
 > 
 > **Languages:** Common,Goblin 
 >  ###### Academic Information
@@ -25,10 +25,10 @@
 > ###### Stats & Senses
 > Stat  |  Value | Sense | Value |
 > ---|---|---|---|
-> **Max HP** | 39 | **Passive Perception** | 9 |
+> **Max HP** | 47 | **Passive Perception** | 9 |
 > **AC** | 12 | **Passive Insight** | 9 |
 > **Initiative** | `= this.modifier` | **Passive Investigation** | 11 |
-> **Proficiency** | 2 | **Darkvision** | None |
+> **Proficiency** | 3 | **Darkvision** | None |
 > ###### Movement
 > Travel Type | Distance | Jump Type | Distance |
 > ---|---|---|---|
@@ -107,7 +107,7 @@ Redrnic’s ultimate ambition is to return to the holy order not as a penitent, 
 #### Boons
 **Applied Learning:** You start each exam with one reroll available.
 
-**Popularity:** Your threshold for friendships is lowered by two points per extra point of popularity above 2, and your threshold for rivals is increased by two points per extra point of popularity. For example, a popularity of 4 has thresholds at 6 and -14.
+**Popularity:** Your threshold for friendships is lowered by one point per point of popularity above 2, and your threshold for rivals becomes one point more extreme per point of popularity above 2. For example, a popularity of 4 has thresholds at +3 and -7.
 
 # Student Dice
 ### Extracurricular - Once per tenday
@@ -165,7 +165,7 @@ Redrnic’s ultimate ambition is to return to the holy order not as a penitent, 
 
 **Groups:** [[2-World/Groups/Academic Cohorts/Cohort of 1508\|Cohort of 1508]],[[2-World/Groups/Colleges/Lorehold College\|Lorehold College]],[[2-World/Groups/Neverwood Guilds/Adventuring Guild\|Adventuring Guild]]
 
-**Quests:** [[2-Quests/The Pub That Crawls\|The Pub That Crawls]],[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]]
+**Quests:** [[2-Quests/The Pub That Crawls\|The Pub That Crawls]],[[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]],[[2-Quests/Nest of the Eldritch Eye\|Nest of the Eldritch Eye]],[[2-Quests/Manthrak’s Malicious Steamroller\|Manthrak’s Malicious Steamroller]],[[2-Quests/In Search of the Forest Spirit\|In Search of the Forest Spirit]]
 
 # Relationships
 **Pets:** None/Unknown
