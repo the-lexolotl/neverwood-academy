@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Hub"],"MyContainer":["[Delimbiyr Vale]]","[[2-World/Regions/Sword Coast.md|Sword Coast]]"],"MyCategory":"Hamlet <80","obsidianUIMode":"preview","image":"Gillian’s Hill.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Gillian’s Hill.md","permalink":"/world/hubs/gillian-s-hill/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":["[[2-World/Regions/Delimbiyr Vale.md|Delimbiyr Vale](/img/user/2-World/Regions/Delimbiyr%20Vale.md)","[[2-World/Regions/Sword Coast.md|Sword Coast]]"],"MyCategory":"Hamlet <80","obsidianUIMode":"preview","image":"Gillian’s Hill.png"}}
+{"tags":["Category/Hub"],"MyContainer":["[[2-World/Regions/Delimbiyr Vale.md|Delimbiyr Vale]]","[[2-World/Regions/Sword Coast.md|Sword Coast]]"],"MyCategory":"Hamlet <80","obsidianUIMode":"preview","image":"Gillian’s Hill.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Gillian’s Hill.md","permalink":"/world/hubs/gillian-s-hill/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":["[[2-World/Regions/Delimbiyr Vale|Delimbiyr Vale]]","[[2-World/Regions/Sword Coast|Sword Coast]]"],"MyCategory":"Hamlet <80","obsidianUIMode":"preview","image":"z_Assets/website/Gillian’s Hill.png"}}
 ---
 
 
@@ -98,10 +98,8 @@ Though small, Gillian’s Hill is not defenceless.
 # NPCs
 | File                                                                      | Race  | Gender | Role    |
 | ------------------------------------------------------------------------- | ----- | ------ | ------- |
-| [[2-World/People/Other/Adalynn Blackstone\|Adalynn Blackstone]]        | Human | Female | Other   |
 | [[2-World/People/Other/Family/Adalynn Blackstone\|Adalynn Blackstone]] | Human | Female | Other   |
 | [[2-World/People/Other/Family/Reynard Blackstone\|Reynard Blackstone]] | Human | Male   | Retired |
-| [[2-World/People/Other/Reynard Blackstone\|Reynard Blackstone]]        | Human | Male   | Other   |
 
 { .block-language-dataview}
 

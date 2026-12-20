@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Hub"],"MyContainer":"[Trackless Sea]]","MyCategory":"Island","obsidianUIMode":"preview","image":"Pasted image 20260511191442.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Mintarn.md","permalink":"/world/hubs/mintarn/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/Trackless Sea.md|Trackless Sea](/img/user/2-World/Regions/Trackless%20Sea.md)","MyCategory":"Island","obsidianUIMode":"preview","image":"Pasted image 20260511191442.png"}}
+{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/Trackless Sea.md|Trackless Sea]]","MyCategory":"Island","obsidianUIMode":"preview","image":"Pasted image 20260511191442.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Mintarn.md","permalink":"/world/hubs/mintarn/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/Trackless Sea|Trackless Sea]]","MyCategory":"Island","obsidianUIMode":"preview","image":"z_Assets/Pasted image 20260511191442.png"}}
 ---
 
 

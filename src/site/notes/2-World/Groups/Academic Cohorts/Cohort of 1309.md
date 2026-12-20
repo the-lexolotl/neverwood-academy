@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Group"],"MyContainer":["[Neverwood Academy]]"],"MyCategory":"Academic Cohort","image":"class of 1309.png","obsidianUIMode":"preview","leader":"Bob","officers":null,"members":null,"initiates":null,"faction":null,"primary_contact":null,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"CohortStatus":"Alumni","school_year":null,"grad_year":1313,"join_year":"1309","dg-path":"World/Groups/Academic Cohorts/Cohort of 1309.md","permalink":"/world/groups/academic-cohorts/cohort-of-1309/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Group"],"MyContainer":["[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy](/img/user/2-World/Hubs/Neverwood%20Academy.md)"],"MyCategory":"Academic Cohort","image":"class of 1309.png","obsidianUIMode":"preview","leader":"Bob","officers":null,"members":null,"initiates":null,"faction":null,"primary_contact":null,"CohortStatus":"Alumni","school_year":null,"grad_year":1313,"join_year":"1309"}}
+{"tags":["Category/Group"],"MyContainer":["[[2-World/Hubs/Neverwood Academy.md|Neverwood Academy]]"],"MyCategory":"Academic Cohort","image":"class of 1309.png","obsidianUIMode":"preview","leader":"Bob","officers":null,"members":null,"initiates":null,"faction":null,"primary_contact":null,"dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"CohortStatus":"Alumni","school_year":null,"grad_year":1313,"join_year":"1309","dg-path":"World/Groups/Academic Cohorts/Cohort of 1309.md","permalink":"/world/groups/academic-cohorts/cohort-of-1309/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Group"],"MyContainer":["[[2-World/Hubs/Neverwood Academy|Neverwood Academy]]"],"MyCategory":"Academic Cohort","image":"z_Assets/classLogos/class of 1309.png","obsidianUIMode":"preview","leader":"Bob","officers":null,"members":null,"initiates":null,"faction":null,"primary_contact":null,"CohortStatus":"Alumni","school_year":null,"grad_year":1313,"join_year":"1309"}}
 ---
 
 
@@ -34,7 +34,6 @@ Cohorts are typically overseen by assigned staff members, such as Guidance Couns
 The following people are members of this group.  
 | File                                                                      | Gender | Race     | Role   | College     |
 | ------------------------------------------------------------------------- | ------ | -------- | ------ | ----------- |
-| [[2-World/People/Other/Grenshel Murgaxor\|Grenshel Murgaxor]]          | Male   | Bullywug | Alumni | Witherbloom |
 | [[2-World/People/Other/Murgaxor/Grenshel Murgaxor\|Grenshel Murgaxor]] | Male   | Bullywug | Alumni | Witherbloom |
 
 { .block-language-dataview}

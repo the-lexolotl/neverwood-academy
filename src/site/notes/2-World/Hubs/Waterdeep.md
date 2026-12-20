@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Hub"],"MyContainer":"[Sword Coast]]","MyCategory":"City +1500","obsidianUIMode":"preview","image":"Pasted image 20260506213418.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Waterdeep.md","permalink":"/world/hubs/waterdeep/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/Sword Coast.md|Sword Coast](/img/user/2-World/Regions/Sword%20Coast.md)","MyCategory":"City +1500","obsidianUIMode":"preview","image":"Pasted image 20260506213418.png"}}
+{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/Sword Coast.md|Sword Coast]]","MyCategory":"City +1500","obsidianUIMode":"preview","image":"Pasted image 20260506213418.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Waterdeep.md","permalink":"/world/hubs/waterdeep/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/Sword Coast|Sword Coast]]","MyCategory":"City +1500","obsidianUIMode":"preview","image":"z_Assets/Pasted image 20260506213418.png"}}
 ---
 
 

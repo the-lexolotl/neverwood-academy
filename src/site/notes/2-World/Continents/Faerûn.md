@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Continent"],"obsidianUIMode":"preview","MyContainer":"[Toril]]","image":"Faerûn.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Continents/Faerûn.md","permalink":"/world/continents/faerun/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Continent"],"obsidianUIMode":"preview","MyContainer":"[[Toril|Toril](/img/user/2-World/Planets/Toril.md)","image":"Faerûn.png"}}
+{"tags":["Category/Continent"],"obsidianUIMode":"preview","MyContainer":"[[Toril|Toril]]","image":"Faerûn.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Continents/Faerûn.md","permalink":"/world/continents/faerun/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Continent"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Planets/Toril|Toril]]","image":"z_Assets/Maps/Faerûn.png"}}
 ---
 
 
@@ -154,18 +154,18 @@ Beneath Faerûn lies the immense Underdark, a labyrinth of caverns and tunnels.
 # Regions
 | File                                                  |
 | ----------------------------------------------------- |
-| [[2-World/Regions/Delimbiyr Vale\|Delimbiyr Vale]] |
 | [[2-World/Regions/Sea of Swords\|Sea of Swords]]   |
 | [[2-World/Regions/Sword Coast\|Sword Coast]]       |
 | [[2-World/Regions/The North\|The North]]           |
 | [[2-World/Regions/Trackless Sea\|Trackless Sea]]   |
+| [[2-World/Regions/Delimbiyr Vale\|Delimbiyr Vale]] |
 
 { .block-language-dataview}
 # Capital Cities
 | File                                             |
 | ------------------------------------------------ |
-| [[2-World/Hubs/Citadel Adbar\|Citadel Adbar]] |
 | [[2-World/Hubs/Baldur’s Gate\|Baldur’s Gate]] |
+| [[2-World/Hubs/Citadel Adbar\|Citadel Adbar]] |
 | [[2-World/Hubs/Luskan\|Luskan]]               |
 | [[2-World/Hubs/Mithral Hall\|Mithral Hall]]   |
 | [[2-World/Hubs/Neverwinter\|Neverwinter]]     |

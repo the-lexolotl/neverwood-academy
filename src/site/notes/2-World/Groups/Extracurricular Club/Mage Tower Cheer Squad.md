@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Group"],"MyContainer":"[Neverwood Academy]]","MyCategory":"Extracurricular Club","image":"Cheer Squad.png","obsidianUIMode":"preview","leaders":null,"staff":null,"members":null,"initiates":null,"primary_contact":null,"Skill1":"Perception","Skill2":"Persuasion","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"clubType":"Sports & Physical Activities","dg-path":"World/Groups/Extracurricular Club/Mage Tower Cheer Squad.md","permalink":"/world/groups/extracurricular-club/mage-tower-cheer-squad/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Group"],"MyContainer":"[[Neverwood Academy|Neverwood Academy](/img/user/2-World/Hubs/Neverwood%20Academy.md)","MyCategory":"Extracurricular Club","image":"Cheer Squad.png","obsidianUIMode":"preview","leaders":null,"staff":null,"members":null,"initiates":null,"primary_contact":null,"Skill1":"Perception","Skill2":"Persuasion","clubType":"Sports & Physical Activities"}}
+{"tags":["Category/Group"],"MyContainer":"[[Neverwood Academy|Neverwood Academy]]","MyCategory":"Extracurricular Club","image":"Cheer Squad.png","obsidianUIMode":"preview","leaders":null,"staff":null,"members":null,"initiates":null,"primary_contact":null,"Skill1":"Perception","Skill2":"Persuasion","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"clubType":"Sports & Physical Activities","dg-path":"World/Groups/Extracurricular Club/Mage Tower Cheer Squad.md","permalink":"/world/groups/extracurricular-club/mage-tower-cheer-squad/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Group"],"MyContainer":"[[2-World/Hubs/Neverwood Academy|Neverwood Academy]]","MyCategory":"Extracurricular Club","image":"z_Assets/Extracurriculars/Cheer Squad.png","obsidianUIMode":"preview","leaders":null,"staff":null,"members":null,"initiates":null,"primary_contact":null,"Skill1":"Perception","Skill2":"Persuasion","clubType":"Sports & Physical Activities"}}
 ---
 
 
@@ -31,9 +31,9 @@ The following people are members of this group.
 | ------------------------------------------------------------------------------------------ | ---------- | --------------- | ------- | ----------- |
 | [[2-World/People/Neverwood Academy/Students/1506/Ezekiel Ironbrand\|Ezekiel Ironbrand]] | Male       | Fire Genasi     | Student | Prismari    |
 | [[2-World/People/Neverwood Academy/Students/1506/Korrin Ironjaw\|Korrin Ironjaw]]       | Male       | Dwarf           | Student | Lorehold    |
-| [[2-World/People/Neverwood Academy/Students/1505/Chaselienne Lain\|Chaselienne Lain]]   | Female     | Elf             | Alumni  | Silverquill |
 | [[2-World/People/Neverwood Academy/Students/1507/Rhys Oakhollow\|Rhys Oakhollow]]       | Non-binary | Firbolg         | Student | Lorehold    |
 | [[2-World/People/Neverwood Academy/Students/1507/Rowan Montagu\|Rowan Montagu]]         | Male       | Orc             | Student | Quandrix    |
+| [[2-World/People/Neverwood Academy/Students/1505/Chaselienne Lain\|Chaselienne Lain]]   | Female     | Elf             | Alumni  | Silverquill |
 | [[2-World/People/Neverwood Academy/Students/1508/Zanther Brown\|Zanther Brown]]         | Male       | Fire Genasi     | Student | Prismari    |
 | [[1-Party/Lyra Everlight/Lyra Everlight\|Lyra Everlight]]                               | Female     | Variant Aasimar | Player  | Silverquill |
 

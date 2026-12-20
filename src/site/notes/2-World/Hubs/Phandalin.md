@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Hub"],"MyContainer":"[The North]]","MyCategory":"Town +200","obsidianUIMode":"preview","image":"Pasted image 20260506223056.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Phandalin.md","permalink":"/world/hubs/phandalin/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/The North.md|The North](/img/user/2-World/Regions/The%20North.md)","MyCategory":"Town +200","obsidianUIMode":"preview","image":"Pasted image 20260506223056.png"}}
+{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/The North.md|The North]]","MyCategory":"Town +200","obsidianUIMode":"preview","image":"Pasted image 20260506223056.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Hubs/Phandalin.md","permalink":"/world/hubs/phandalin/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"[[2-World/Regions/The North|The North]]","MyCategory":"Town +200","obsidianUIMode":"preview","image":"z_Assets/Pasted image 20260506223056.png"}}
 ---
 
 

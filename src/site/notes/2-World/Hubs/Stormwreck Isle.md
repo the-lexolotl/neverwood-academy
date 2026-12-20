@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Hub"],"MyContainer":"None","MyCategory":"Island","obsidianUIMode":"preview","image":"Pasted image 20260506224006.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"aliases":["Stormwreck Isles"],"dg-path":"World/Hubs/Stormwreck Isle.md","permalink":"/world/hubs/stormwreck-isle/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"None","MyCategory":"Island","obsidianUIMode":"preview","image":"Pasted image 20260506224006.png","aliases":["Stormwreck Isles"]}}
+{"tags":["Category/Hub"],"MyContainer":"None","MyCategory":"Island","obsidianUIMode":"preview","image":"Pasted image 20260506224006.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"aliases":["Stormwreck Isles"],"dg-path":"World/Hubs/Stormwreck Isle.md","permalink":"/world/hubs/stormwreck-isle/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Hub"],"MyContainer":"None","MyCategory":"Island","obsidianUIMode":"preview","image":"z_Assets/Pasted image 20260506224006.png","aliases":["Stormwreck Isles"]}}
 ---
 
 
