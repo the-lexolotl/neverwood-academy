@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[Eberron Material Plane]]","image":"Pasted image 20260511224241.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Planets/Eberron.md","permalink":"/world/planets/eberron/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Realms/Eberron Material Plane\|Eberron Material Plane](/img/user/2-World/Realms/Eberron%20Material%20Plane.md)","image":"Pasted image 20260511224241.png"}}
+{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Realms/Eberron Material Plane.md|Eberron Material Plane]]","image":"Pasted image 20260511224241.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Planets/Eberron.md","permalink":"/world/planets/eberron/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Realms/Eberron Material Plane|Eberron Material Plane]]","image":"z_Assets/Pasted image 20260511224241.png"}}
 ---
 
 

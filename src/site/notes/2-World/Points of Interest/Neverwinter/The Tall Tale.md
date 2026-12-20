@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/PointofInterest"],"MyContainer":["[Blacklake District]]","[[2-World/Hubs/Neverwinter.md|Neverwinter]]"],"MyCategory":"Tavern","obsidianUIMode":"preview","image":"The Tall Tale.jpg","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"Connected_Quests":["[[2-Quests/The Pub That Crawls|The Pub That Crawls](/img/user/2-World/Places/Blacklake%20District.md)"],"dg-show-backlinks":true,"dg-path":"World/Points of Interest/Neverwinter/The Tall Tale.md","permalink":"/world/points-of-interest/neverwinter/the-tall-tale/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/PointofInterest"],"MyContainer":["[Blacklake District]]","[[2-World/Hubs/Neverwinter.md|Neverwinter]]"],"MyCategory":"Tavern","obsidianUIMode":"preview","image":"The Tall Tale.jpg","Connected_Quests":["[[2-Quests/The Pub That Crawls|The Pub That Crawls](/img/user/2-World/Places/Blacklake%20District.md)"]}}
+{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Blacklake District.md|Blacklake District]]","[[2-World/Hubs/Neverwinter.md|Neverwinter]]"],"MyCategory":"Tavern","obsidianUIMode":"preview","image":"The Tall Tale.jpg","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"Connected_Quests":["[[2-Quests/The Pub That Crawls|The Pub That Crawls]]"],"dg-show-backlinks":true,"dg-path":"World/Points of Interest/Neverwinter/The Tall Tale.md","permalink":"/world/points-of-interest/neverwinter/the-tall-tale/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/PointofInterest"],"MyContainer":["[[2-World/Places/Blacklake District|Blacklake District]]","[[2-World/Hubs/Neverwinter|Neverwinter]]"],"MyCategory":"Tavern","obsidianUIMode":"preview","image":"z_Assets/The Pub That Crawls/The Tall Tale.jpg","Connected_Quests":["[[2-Quests/The Pub That Crawls|The Pub That Crawls]]"]}}
 ---
 
 
@@ -35,10 +35,10 @@ This sturdy pub looks like it was plucked out of a picturesque hamlet. Its weath
 # People
 | File                                                                                 | Race     | Gender | Role           |
 | ------------------------------------------------------------------------------------ | -------- | ------ | -------------- |
-| [[2-World/People/Neverwinter/The Pub That Crawls/Cedric the Orc\|Cedric the Orc]] | Orc      | Male   | Tavern Ghost   |
 | [[2-World/People/Neverwinter/The Pub That Crawls/Cedric the Kor\|Cedric the Kor]] | Kor      | Male   | Tavern Ghost   |
-| [[2-World/People/Neverwinter/The Pub That Crawls/Orestes Alaris\|Orestes Alaris]] | Half-Orc | Male   | Tavern Founder |
+| [[2-World/People/Neverwinter/The Pub That Crawls/Cedric the Orc\|Cedric the Orc]] | Orc      | Male   | Tavern Ghost   |
 | [[2-World/People/Neverwinter/The Pub That Crawls/Marcellus\|Marcellus]]           | Loxodon  | Male   | Tavern Manager |
+| [[2-World/People/Neverwinter/The Pub That Crawls/Orestes Alaris\|Orestes Alaris]] | Half-Orc | Male   | Tavern Founder |
 
 { .block-language-dataview}
 

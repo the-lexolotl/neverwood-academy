@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[Greyspace]]","image":"Pasted image 20260505134638.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Planets/Oerth.md","permalink":"/world/planets/oerth/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Star Systems/Greyspace\|Greyspace](/img/user/2-World/Star%20Systems/Greyspace.md)","image":"Pasted image 20260505134638.png"}}
+{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Star Systems/Greyspace.md|Greyspace]]","image":"Pasted image 20260505134638.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Planets/Oerth.md","permalink":"/world/planets/oerth/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Star Systems/Greyspace|Greyspace]]","image":"z_Assets/Pasted image 20260505134638.png"}}
 ---
 
 

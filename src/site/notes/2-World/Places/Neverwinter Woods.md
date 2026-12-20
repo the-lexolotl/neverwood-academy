@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Place"],"MyContainer":["[Neverwinter]]","[[2-World/Regions/The North.md|The North]]"],"MyCategory":["Wilderness","Forest Region"],"obsidianUIMode":"preview","image":"Template_Place_Placeholder.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"Connected_Quests":["[[Miaukier Must Die!|Miaukier Must Die!](/img/user/2-World/Hubs/Neverwinter.md)"],"aliases":["Neverwinter wood"],"dg-path":"World/Places/Neverwinter Woods.md","permalink":"/world/places/neverwinter-woods/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Place"],"MyContainer":["[Neverwinter]]","[[2-World/Regions/The North.md|The North]]"],"MyCategory":["Wilderness","Forest Region"],"obsidianUIMode":"preview","image":"Template_Place_Placeholder.png","Connected_Quests":["[[Miaukier Must Die!|Miaukier Must Die!](/img/user/2-World/Hubs/Neverwinter.md)"],"aliases":["Neverwinter wood"]}}
+{"tags":["Category/Place"],"MyContainer":["[[2-World/Hubs/Neverwinter.md|Neverwinter]]","[[2-World/Regions/The North.md|The North]]"],"MyCategory":["Wilderness","Forest Region"],"obsidianUIMode":"preview","image":"Template_Place_Placeholder.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"Connected_Quests":["[[Miaukier Must Die!|Miaukier Must Die!]]"],"aliases":["Neverwinter wood"],"dg-path":"World/Places/Neverwinter Woods.md","permalink":"/world/places/neverwinter-woods/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Place"],"MyContainer":["[[2-World/Hubs/Neverwinter|Neverwinter]]","[[2-World/Regions/The North|The North]]"],"MyCategory":["Wilderness","Forest Region"],"obsidianUIMode":"preview","image":"z_Assets/Placeholder Images/Template_Place_Placeholder.png","Connected_Quests":["[[2-Quests/Miaukier Must Die!|Miaukier Must Die!]]"],"aliases":["Neverwinter wood"]}}
 ---
 
 
@@ -21,10 +21,10 @@ The woods themselves are far from empty. They are home to a wide range of creatu
 Despite these risks, the Neverwinter Woods remain an important resource for both the city and the academy. Students occasionally venture into its outer reaches under supervision to study its ecology, gather materials, or test survival skills. Yet even these controlled excursions carry an undercurrent of uncertainty, for the woods are not entirely passive. Paths shift, sounds travel strangely, and there is a persistent sense that something within the forest is always watching—aware of those who pass through it, and perhaps aware of the hidden academy it protects.
 
 # Quests
-| File                                                                               | Status      | Date Obtained |
-| ---------------------------------------------------------------------------------- | ----------- | ------------- |
-| [[2-Quests/Manthrak’s Malicious Steamroller\|Manthrak’s Malicious Steamroller]] | In Progress | 27 Jun, 2026  |
-| [[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]]                             | Complete    | 13 Sep, 2025  |
+| File                                                                               | Status   | Date Obtained |
+| ---------------------------------------------------------------------------------- | -------- | ------------- |
+| [[2-Quests/Manthrak’s Malicious Steamroller\|Manthrak’s Malicious Steamroller]] | Complete | 27 Jun, 2026  |
+| [[2-Quests/Miaukier Must Die!\|Miaukier Must Die!]]                             | Complete | 13 Sep, 2025  |
 
 { .block-language-dataview}
 

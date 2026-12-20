@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[Realmspace]]","image":"toril-2023-1.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Planets/Toril.md","permalink":"/world/planets/toril/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Star Systems/Realmspace\|Realmspace](/img/user/2-World/Star%20Systems/Realmspace.md)","image":"toril-2023-1.png"}}
+{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Star Systems/Realmspace.md|Realmspace]]","image":"toril-2023-1.png","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Planets/Toril.md","permalink":"/world/planets/toril/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Planet"],"obsidianUIMode":"preview","MyContainer":"[[2-World/Star Systems/Realmspace|Realmspace]]","image":"z_Assets/Maps/toril-2023-1.png"}}
 ---
 
 
@@ -83,8 +83,8 @@ The Endless Ice Sea lies to the north of [[2-World/Continents/Faerûn\|Faerûn]]
 # Continents
 | File                                         |
 | -------------------------------------------- |
-| [[2-World/Continents/Kara-Tur\|Kara-Tur]] |
 | [[2-World/Continents/Faerûn\|Faerûn]]     |
+| [[2-World/Continents/Kara-Tur\|Kara-Tur]] |
 
 { .block-language-dataview}
 
@@ -94,6 +94,7 @@ The Endless Ice Sea lies to the north of [[2-World/Continents/Faerûn\|Faerûn]]
 | [[2-World/Hubs/Neverwood Academy\|Neverwood Academy]]       |
 | [[2-World/Hubs/Daggerford\|Daggerford]]                     |
 | [[2-World/Hubs/Gillian’s Hill\|Gillian’s Hill]]             |
+| [[2-World/Hubs/Stillwater\|Stillwater]]                     |
 | [[2-World/Hubs/Morgrave University\|Morgrave University]]   |
 | [[2-World/Hubs/The Malatran Plateau\|The Malatran Plateau]] |
 | [[2-World/Hubs/Baldur’s Gate\|Baldur’s Gate]]               |

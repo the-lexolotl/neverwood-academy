@@ -1,5 +1,5 @@
 ---
-{"tags":["Category/Place"],"MyContainer":"[Neverwood Academy]]","MyCategory":["Academic College"],"obsidianUIMode":"preview","image":"map-1.6-witherbloom-campus.jpg","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Places/Witherbloom Campus.md","permalink":"/world/places/witherbloom-campus/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Place"],"MyContainer":"[[Neverwood Academy|Neverwood Academy](/img/user/2-World/Hubs/Neverwood%20Academy.md)","MyCategory":["Academic College"],"obsidianUIMode":"preview","image":"map-1.6-witherbloom-campus.jpg"}}
+{"tags":["Category/Place"],"MyContainer":"[[Neverwood Academy|Neverwood Academy]]","MyCategory":["Academic College"],"obsidianUIMode":"preview","image":"map-1.6-witherbloom-campus.jpg","dg-publish":true,"dg-show-local-graph":true,"dg-show-inline-title":true,"dg-show-backlinks":true,"dg-path":"World/Places/Witherbloom Campus.md","permalink":"/world/places/witherbloom-campus/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dgShowInlineTitle":true,"dgPassFrontmatter":true,"dg-note-properties":{"tags":["Category/Place"],"MyContainer":"[[2-World/Hubs/Neverwood Academy|Neverwood Academy]]","MyCategory":["Academic College"],"obsidianUIMode":"preview","image":"z_Assets/Maps/Campus Maps/map-1.6-witherbloom-campus.jpg"}}
 ---
 
 
@@ -23,6 +23,7 @@ The atmosphere is heavy, humid, and deeply alive. Sounds carry strangely through
 # Quests
 | File                                                           | Status   | Date Obtained |
 | -------------------------------------------------------------- | -------- | ------------- |
+| [[2-Quests/Mascots Everywhere!\|Mascots Everywhere!]]       | Complete | 05 Sep, 2026  |
 | [[2-Quests/Secrets in Sedgemoor\|Secrets in Sedgemoor]]     | Complete | 18 Apr, 2026  |
 | [[2-Quests/Ricards Riches\|Ricards Riches]]                 | Complete | 07 Nov, 2025  |
 | [[2-Quests/The Price of Integrity\|The Price of Integrity]] | Complete | 15 Oct, 2025  |
@@ -36,19 +37,18 @@ The atmosphere is heavy, humid, and deeply alive. Sounds carry strangely through
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Valentin\|Valentin]]                         | Vampire      | Male       | College Dean        |
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Beledros Witherbloom\|Beledros Witherbloom]] | Dragon       | Female     | Founder Dragon      |
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Miaukier\|Miaukier]]                         | Cat          | Male       | Other               |
-| [[2-World/People/Other/Miaukier\|Miaukier]]                                                       | Cat          | Male       | Other               |
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Serafina Onyx\|Serafina Onyx]]               | Human        | Female     | Professor of Decay  |
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Tivash\|Tivash]]                             | Human        | Male       | Professor of Decay  |
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Venoc Plaguescale\|Venoc Plaguescale]]       | Dragonborn   | Male       | Professor of Decay  |
-| [[2-World/People/Neverwood Academy/Staff/Witherbloom/Kojil the Tamer\|Kojil the Tamer]]           | Firbolg      | Male       | Professor of Growth |
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Asana Vargundil\|Asana Vargundil]]           | Elf          | Female     | Professor of Growth |
-| [[2-World/People/Neverwood Academy/Staff/Witherbloom/Willowdusk\|Willowdusk]]                     | Treant       | Female     | Professor of Growth |
-| [[2-World/People/Neverwood Academy/Staff/Witherbloom/Verooja\|Verooja]]                           | Loxodon      | Male       | Professor of Growth |
+| [[2-World/People/Neverwood Academy/Staff/Witherbloom/Kojil the Tamer\|Kojil the Tamer]]           | Firbolg      | Male       | Professor of Growth |
 | [[2-World/People/Neverwood Academy/Staff/Witherbloom/Verelda Lang\|Verelda Lang]]                 | Dryad        | Female     | Professor of Growth |
+| [[2-World/People/Neverwood Academy/Staff/Witherbloom/Verooja\|Verooja]]                           | Loxodon      | Male       | Professor of Growth |
+| [[2-World/People/Neverwood Academy/Staff/Witherbloom/Willowdusk\|Willowdusk]]                     | Treant       | Female     | Professor of Growth |
 | [[2-World/People/Neverwood Academy/Students/1506/Calypso Virellis\|Calypso Virellis]]             | Gorgon       | Female     | Student             |
 | [[2-World/People/Neverwood Academy/Students/1506/Cassian Veyne\|Cassian Veyne]]                   | Dhampir      | Non-binary | Student             |
-| [[2-World/People/Neverwood Academy/Students/1506/Lazareth Hollowvein\|Lazareth Hollowvein]]       | Undead       | Male       | Student             |
 | [[2-World/People/Neverwood Academy/Students/1506/Lirien Emberlace\|Lirien Emberlace]]             | Firbolg      | Female     | Student             |
+| [[2-World/People/Neverwood Academy/Students/1506/Lazareth Hollowvein\|Lazareth Hollowvein]]       | Undead       | Male       | Student             |
 | [[2-World/People/Neverwood Academy/Students/1506/Sable Darkroot\|Sable Darkroot]]                 | Dhampir      | Non-binary | Student             |
 | [[2-World/People/Neverwood Academy/Students/1506/Sariah Moonshadow\|Sariah Moonshadow]]           | Shadar-Kai   | Female     | Student             |
 | [[2-World/People/Neverwood Academy/Students/1506/Vesra Thornwhisper\|Vesra Thornwhisper]]         | Tiefling     | Female     | Student             |
